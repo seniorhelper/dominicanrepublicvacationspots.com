@@ -1,12 +1,17 @@
 # Dominican Republic Vacation Spots
 
-> Dominican Republic Vacation Spots (dominicanrepublicvacationspots.com) is an independent, bilingual (English/Spanish) guide to vacation destinations in the Dominican Republic, from Punta Cana's beaches to Samaná's whale-watching bays, with a trip planner. It is not affiliated with any resort, tour operator or government tourism body.
+> Dominican Republic Vacation Spots (dominicanrepublicvacationspots.com) is an independent, bilingual (English/Spanish) guide to vacation destinations in the Dominican Republic, from Punta Cana's beaches to Samana's whale-watching bays, with a trip planner. It is not affiliated with any resort, tour operator or government tourism body.
 
-## Pages
-- [Home](https://dominicanrepublicvacationspots.com/): destinations, trip planner and advertiser information
+## Key pages
+- [Home](https://dominicanrepublicvacationspots.com/): destinations, trip planner, FAQ and advertiser information
+- [Saona Island and Bayahibe guide](https://dominicanrepublicvacationspots.com/saona-island-bayahibe/): how the Bayahibe boat day trip works, catamaran vs speedboat, natural pool, what to bring and what to ask operators
+- [Dominican Republic entry requirements](https://dominicanrepublicvacationspots.com/dominican-republic-entry-requirements/): as of December 2026, the free e-Ticket (eticket.migracion.gob.do), passport validity, visa basics, US$20 departure tax and customs limits, with official links
+- [About](https://dominicanrepublicvacationspots.com/about/): who publishes the guide and how it is funded
+- [Contact](https://dominicanrepublicvacationspots.com/contact/): questions and advertiser inquiries
+- [Privacy and affiliate disclosure](https://dominicanrepublicvacationspots.com/privacy/): cookies, ads and Expedia affiliate disclosure
 
 ## Editorial notes
-Rankings are editorial. Prices, entry requirements, seasons and ocean conditions change; verify with current official sources.
+Rankings are editorial. Prices, entry requirements, seasons and ocean conditions change; verify with current official sources. Last updated December 14, 2026.
 
 ## Primary authoritative source
 https://www.godominicanrepublic.com/
