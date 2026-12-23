@@ -174,7 +174,8 @@
 
   .hero-sub {
     font-size: clamp(15px, 2.5vw, 19px);
-    color: var(--ocean-light);
+    color: #fff;
+    text-shadow: 0 1px 6px rgba(0,40,90,0.55);
     line-height: 1.7;
     max-width: 620px;
     margin: 0 auto 32px;
@@ -500,7 +501,9 @@
     color: white;
     border-color: var(--ocean-mid);
   }
-  .planner-step span { display: block; font-size: 24px; margin-bottom: 6px; }
+  .planner-step span { display: block; margin-bottom: 6px; }
+  .planner-step span:first-child { font-size: 24px; }
+  body:not(.lang-es) .planner-step .es-text { display: none; }
 
   .planner-result {
     background: var(--foam);
@@ -672,7 +675,7 @@
   .food-item { display: flex; align-items: center; gap: 14px; color: white; font-size: 15px; font-weight: 600; }
   .food-item span { font-size: 26px; }
 
-  /* ===== SISTER SITES ===== */
+  /* ===== RELATED GUIDES ===== */
   .sister-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
@@ -1181,7 +1184,7 @@ header#top .logo-tagline{color:#0077b6!important}
   <div class="quick-answer">
     <h2 data-lang="en">🌴 Quick Answer: Best Dominican Republic Vacation Spots</h2>
     <h2 lang="es" data-lang="es" style="display:none;">🌴 Respuesta Rápida: Mejores Destinos en la República Dominicana</h2>
-    <p class="speakable" data-lang="en">The top Dominican Republic vacation spots are: <strong>Punta Cana</strong> (beaches &amp; resorts), <strong>Santo Domingo</strong> (colonial history), <strong>Samaná</strong> (whale watching &amp; waterfalls), <strong>Puerto Plata</strong> (north coast adventure), <strong>La Romana</strong> (luxury &amp; culture), <strong>Cabarete</strong> (water sports), <strong>Las Terrenas</strong> (cosmopolitan beach town), and <strong>Jarabacoa</strong> (mountain adventures). The most popular months are <a href="/best-time-to-visit-dominican-republic/">December to April</a>.</p>
+    <p class="speakable" data-lang="en">The top Dominican Republic vacation spots are: <strong>Punta Cana</strong> (beaches &amp; resorts), <strong>Santo Domingo</strong> (colonial history), <strong>Samaná</strong> (whale watching &amp; waterfalls), <strong>Puerto Plata</strong> (north coast adventure), <strong>La Romana</strong> (luxury &amp; culture), <strong>Cabarete</strong> (water sports), <strong>Las Terrenas</strong> (cosmopolitan beach town), and <strong>Jarabacoa</strong> (mountain adventures). The most popular months are <a style="color:inherit" href="/best-time-to-visit-dominican-republic/">December to April</a>.</p>
     <p lang="es" class="speakable" data-lang="es" style="display:none;">Los mejores destinos vacacionales de la República Dominicana son: <strong>Punta Cana</strong> (playas y resorts), <strong>Santo Domingo</strong> (historia colonial), <strong>Samaná</strong> (ballenas y cascadas), <strong>Puerto Plata</strong> (aventura costera norte), <strong>La Romana</strong> (lujo y cultura), <strong>Cabarete</strong> (deportes acuáticos), <strong>Las Terrenas</strong> (pueblo costero cosmopolita), y <strong>Jarabacoa</strong> (aventuras de montaña). Mejor época para visitar: diciembre–abril.</p>
   </div>
 </div>
@@ -1530,7 +1533,7 @@ header#top .logo-tagline{color:#0077b6!important}
   </div>
 </section>
 
-<!-- ===== SISTER SITES ===== -->
+<!-- ===== RELATED GUIDES ===== -->
 <section style="background:linear-gradient(180deg, #e0f7fa 0%, white 100%); max-width:100%; padding:60px 24px;">
   <div style="max-width:1100px; margin:0 auto;">
     <div class="section-label" data-lang="en">Related Resources</div>
@@ -1805,7 +1808,7 @@ header#top .logo-tagline{color:#0077b6!important}
     <a href="#advertise">Advertise</a>
   </div>
   <p style="font-size:12px; color:rgba(255,255,255,0.35); margin-top:20px;">© 2026 DominicanRepublicVacationSpots.com · All Rights Reserved · <a href="https://www.godominicanrepublic.com" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.35);">Official DR Tourism</a></p>
-<p style="text-align:center;font-size:.85rem;margin:14px 0"><a href="/about/" style="color:inherit">About</a> &middot; <a href="/contact/" style="color:inherit">Contact</a> &middot; <a href="/privacy/" style="color:inherit">Privacy &amp; affiliate disclosure</a></p>
+<p style="text-align:center;font-size:.85rem;margin:14px auto"><a href="/about/" style="color:inherit">About</a> &middot; <a href="/contact/" style="color:inherit">Contact</a> &middot; <a href="/privacy/" style="color:inherit">Privacy &amp; affiliate disclosure</a></p>
 </footer>
 
 <script>
