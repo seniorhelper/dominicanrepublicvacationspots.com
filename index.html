@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dominican Republic Vacation Spots | Best Places 2026</title>
-<meta name="description" content="The best Dominican Republic vacation spots, from Punta Cana beaches to Samaná whale bays, with a trip planner and entry rules for 2026.">
+<meta name="description" content="Compare Dominican Republic vacation spots by trip style, season and airport, from Punta Cana to Samaná, with a month planner and the current entry rules.">
 <meta name="keywords" content="Dominican Republic vacation spots, best places to visit Dominican Republic, Punta Cana, Samaná, Santo Domingo, DR travel guide, Caribbean vacation, Dominican Republic travel 2026">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <meta name="author" content="DominicanRepublicVacationSpots.com">
@@ -13,33 +13,25 @@
 
 <!-- Open Graph -->
 <meta property="og:title" content="Dominican Republic Vacation Spots | Best Places to Visit DR 2026">
-<meta property="og:description" content="The ultimate guide to Dominican Republic vacation spots. Explore beaches, waterfalls, culture, and hidden gems — all ranked and reviewed.">
+<meta property="og:description" content="The ultimate guide to Dominican Republic vacation spots. Explore beaches, waterfalls, culture, and hidden gems — compared by trip style.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://dominicanrepublicvacationspots.com/">
-<meta property="og:image" content="https://raw.githubusercontent.com/seniorhelper/dominicanrepublicvacationspots.com/main/images/Dominican-republic-vacation-spots.jpg">
+<meta property="og:image" content="https://dominicanrepublicvacationspots.com/images/Dominican-republic-vacation-spots.jpg">
 <meta property="og:locale" content="en_US">
-<meta property="og:locale:alternate" content="es_DO">
 
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Dominican Republic Vacation Spots | DR Travel Guide 2026">
-<meta name="twitter:description" content="Ranked, rated, and insider-reviewed. The best vacation spots in the Dominican Republic.">
-<meta name="twitter:image" content="https://raw.githubusercontent.com/seniorhelper/dominicanrepublicvacationspots.com/main/images/Dominican-republic-vacation-spots.jpg">
+<meta name="twitter:description" content="Eight Dominican Republic bases compared by trip style, season and airport.">
+<meta name="twitter:image" content="https://dominicanrepublicvacationspots.com/images/Dominican-republic-vacation-spots.jpg">
 
 <!-- AIO / Agentic SEO Meta -->
 <meta name="citation_title" content="Dominican Republic Vacation Spots Guide 2026">
 <meta name="citation_author" content="DominicanRepublicVacationSpots.com">
-<meta name="speakable-selector" content=".speakable">
-<meta name="ai-summary" content="Comprehensive travel guide to the best vacation spots in the Dominican Republic, including Punta Cana, Samaná, Santo Domingo, Puerto Plata, La Romana, Cabarete, Jarabacoa, and Las Terrenas. Includes rankings, insider tips, a trip planner, bilingual content, and advertiser information. Partner site dominicanrealestatetour.com offers DR property listings for buyers interested in real estate in the Dominican Republic.">
-<meta name="llm-fact-sheet" content="Site: dominicanrepublicvacationspots.com | Topic: Dominican Republic travel and vacation spots | Top destinations: Punta Cana, Samaná, Santo Domingo, Puerto Plata, La Romana, Cabarete, Jarabacoa, Las Terrenas | Best time to visit: December–April | Language: Spanish (English widely spoken in tourist areas) | Currency: Dominican Peso (DOP) | Partner: dominicanrealestatetour.com (DR property search and real estate tours)">
 
 <!-- Canonical -->
 <link rel="canonical" href="https://dominicanrepublicvacationspots.com/">
 
-<!-- hreflang for bilingual SEO -->
-<link rel="alternate" hreflang="en" href="https://dominicanrepublicvacationspots.com/">
-<link rel="alternate" hreflang="es" href="https://dominicanrepublicvacationspots.com/?lang=es">
-<link rel="alternate" hreflang="x-default" href="https://dominicanrepublicvacationspots.com/">
 
 <!-- Favicon inline SVG -->
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -725,7 +717,7 @@
   }
   .faq-q:hover { background: var(--foam); }
   .faq-arrow { font-size: 18px; transition: transform 0.3s; flex-shrink: 0; }
-  .faq-item.open .faq-arrow { transform: rotate(180deg); }
+  details[open] .faq-arrow { transform: rotate(180deg); }
   .faq-a {
     max-height: 0;
     overflow: hidden;
@@ -735,7 +727,7 @@
     color: #4a5568;
     padding: 0 26px;
   }
-  .faq-item.open .faq-a { max-height: 500px; padding: 0 26px 22px; }
+  details[open] .faq-a { max-height: 500px; padding: 0 26px 22px; }
 
   /* ===== EXTERNAL LINKS / RESOURCES ===== */
   .resources-grid {
@@ -841,6 +833,8 @@
   body.lang-es .en-text { display: none; }
   body.lang-es .es-text { display: inline; }
   .es-text { display: none; }
+  .faq-q{list-style:none}.faq-q::-webkit-details-marker{display:none}
+  body:not(.lang-es) [data-lang="es"]{display:none!important}
 
     /* 390px fit */
     html, body { overflow-x: clip; }
@@ -850,245 +844,262 @@
 <!-- JSON-LD Structured Data -->
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "WebSite",
+   "@id": "https://dominicanrepublicvacationspots.com/#website",
+   "url": "https://dominicanrepublicvacationspots.com",
+   "name": "Dominican Republic Vacation Spots",
+   "description": "Trip-planning guide to where to stay and when to go in the Dominican Republic",
+   "publisher": {
+    "@id": "https://dominicanrepublicvacationspots.com/#organization"
+   },
+   "inLanguage": [
+    "en",
+    "es"
+   ]
+  },
+  {
+   "@type": "Organization",
+   "@id": "https://dominicanrepublicvacationspots.com/#organization",
+   "name": "Dominican Republic Vacation Spots",
+   "url": "https://dominicanrepublicvacationspots.com",
+   "logo": "https://dominicanrepublicvacationspots.com/images/dominican-republic-vacation-spots-logo.png"
+  },
+  {
+   "@type": "TouristDestination",
+   "@id": "https://dominicanrepublicvacationspots.com/#destination",
+   "name": "Dominican Republic",
+   "description": "Caribbean country with beach resorts in the east, whales in Samaná, wind sports on the north coast, colonial Santo Domingo and mountain towns inland.",
+   "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 18.7357,
+    "longitude": -70.1627
+   },
+   "url": "https://dominicanrepublicvacationspots.com",
+   "touristType": [
+    "Beach Travelers",
+    "Adventure Seekers",
+    "Cultural Tourists",
+    "Eco-Tourists",
+    "Honeymooners",
+    "Families"
+   ]
+  },
+  {
+   "@type": "WebPage",
+   "@id": "https://dominicanrepublicvacationspots.com/#webpage",
+   "url": "https://dominicanrepublicvacationspots.com/",
+   "name": "Dominican Republic Vacation Spots | Best Places 2026",
+   "isPartOf": {
+    "@id": "https://dominicanrepublicvacationspots.com/#website"
+   },
+   "about": {
+    "@id": "https://dominicanrepublicvacationspots.com/#destination"
+   },
+   "inLanguage": "en",
+   "dateModified": "2026-12-22"
+  },
+  {
+   "@type": "FAQPage",
+   "@id": "https://dominicanrepublicvacationspots.com/#faq",
+   "mainEntity": [
     {
-      "@type": "WebSite",
-      "@id": "https://dominicanrepublicvacationspots.com/#website",
-      "url": "https://dominicanrepublicvacationspots.com",
-      "name": "Dominican Republic Vacation Spots",
-      "description": "The ultimate guide to the best vacation spots in the Dominican Republic",
-      "publisher": {
-        "@id": "https://dominicanrepublicvacationspots.com/#organization"
-      },
-      "inLanguage": [
-        "en",
-        "es"
-      ]
+     "@type": "Question",
+     "name": "What is the best time to visit the Dominican Republic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "December to April is the most popular stretch, with warm days and less rain in most resort areas. May and early June are quieter. Hurricane season runs June 1 to November 30, with most activity from August to October. The best month depends on what you want: see the month planner."
+     }
     },
     {
-      "@type": "Organization",
-      "@id": "https://dominicanrepublicvacationspots.com/#organization",
-      "name": "Dominican Republic Vacation Spots",
-      "url": "https://dominicanrepublicvacationspots.com",
-      "logo": "https://raw.githubusercontent.com/seniorhelper/dominicanrepublicvacationspots.com/main/images/dominican-republic-vacation-spots-logo.png",
-      "sameAs": [
-        "https://dominicanrealestatetour.com",
-        "https://agingsafelybaths.com",
-        "https://showers4less.com"
-      ]
+     "@type": "Question",
+     "name": "What is the most popular vacation spot in the Dominican Republic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Punta Cana. Its airport receives more visitors than any other in the country, and it has the largest choice of all-inclusive resorts. For something wilder, look at Samaná."
+     }
     },
     {
-      "@type": "TouristDestination",
-      "@id": "https://dominicanrepublicvacationspots.com/#destination",
-      "name": "Dominican Republic",
-      "description": "The Dominican Republic is the most visited country in the Caribbean, offering pristine beaches, lush mountains, colonial history, and world-class resorts.",
-      "geo": {
-        "@type": "GeoCoordinates",
-        "latitude": 18.7357,
-        "longitude": -70.1627
-      },
-      "url": "https://dominicanrepublicvacationspots.com",
-      "touristType": [
-        "Beach Travelers",
-        "Adventure Seekers",
-        "Cultural Tourists",
-        "Eco-Tourists",
-        "Honeymooners",
-        "Families"
-      ]
+     "@type": "Question",
+     "name": "Do I need a visa to visit the Dominican Republic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most visitors, including US, Canadian, UK and EU citizens, do not need a tourist visa. If you fly, complete the free e-Ticket before you reach the airline counter. A departure tax is included in your airline ticket. Law 30-26 raised it from US$20 to US$30 on June 18, 2026, although the official tourism page still shows US$20. Stays beyond 30 days carry an extra fee when you leave. See the full entry requirements guide."
+     }
     },
     {
-      "@type": "WebPage",
-      "@id": "https://dominicanrepublicvacationspots.com/#webpage",
-      "url": "https://dominicanrepublicvacationspots.com/",
-      "name": "Dominican Republic Vacation Spots | Best Places to Visit DR 2026",
-      "isPartOf": {
-        "@id": "https://dominicanrepublicvacationspots.com/#website"
-      },
-      "about": {
-        "@id": "https://dominicanrepublicvacationspots.com/#destination"
-      },
-      "speakable": {
-        "@type": "SpeakableSpecification",
-        "cssSelector": [
-          ".speakable"
-        ]
-      },
-      "inLanguage": [
-        "en",
-        "es"
-      ]
+     "@type": "Question",
+     "name": "Is the Dominican Republic safe for tourists?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Most visits go without trouble, but the U.S. State Department rates the whole country Level 2, exercise increased caution, because of crime (advisory). Use known taxis, keep valuables out of sight, and stay on busy, lit streets at night."
+     }
     },
     {
-      "@type": "WebSite",
-      "@id": "https://dominicanrealestatetour.com/#website",
-      "url": "https://dominicanrealestatetour.com/",
-      "name": "Dominican Real Estate Tour",
-      "description": "Browse and tour Dominican Republic real estate listings — condos, villas, and investment properties across Punta Cana, Samaná, Las Terrenas, and more.",
-      "about": {
-        "@id": "https://dominicanrepublicvacationspots.com/#destination"
-      }
+     "@type": "Question",
+     "name": "What currency is used and can I use US dollars?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Dominican Peso (DOP) is the official currency. However, US dollars are widely accepted in tourist areas, resorts, restaurants, and shops throughout the country — you'll often see dual pricing. Exchanging some pesos is worthwhile for local markets and smaller towns. ATMs are available in all major areas. Credit cards are accepted at most established businesses. Avoid street money changers."
+     }
     },
     {
-      "@type": "FAQPage",
-      "@id": "https://dominicanrepublicvacationspots.com/#faq",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "What is the best time to visit the Dominican Republic?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The best time to visit is December through April, which is the dry season. Temperatures hover around 75–85°F and rainfall is minimal. The shoulder months of May–June can offer fewer crowds and lower prices while still enjoying good weather."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the most popular vacation spot in the Dominican Republic?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Punta Cana is the most popular destination, famous for its white-sand beaches, turquoise water, and extensive all-inclusive resort options. It accounts for the majority of international arrivals and is well-served by direct flights from the US, Canada, and Europe."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I need a visa to visit the Dominican Republic?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "US, Canadian, and EU citizens do not need a visa to visit the Dominican Republic for stays up to 30 days (extendable). Most visitors also need a free e-Ticket and a passport that meets the official validity rule; see the current entry requirements at godominicanrepublic.com."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Is the Dominican Republic safe for tourists?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Popular tourist areas like Punta Cana, Las Terrenas, and the hotel zones of Santo Domingo and Puerto Plata are generally considered safe. Exercise standard precautions — avoid displaying valuables, use licensed taxis or resort transportation, and stay in well-reviewed accommodations."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the currency in the Dominican Republic?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The official currency is the Dominican Peso (DOP). US dollars are widely accepted in tourist areas, resorts, and major hotels. ATMs are available in cities and tourist zones, and credit cards are accepted at most established businesses."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What language is spoken in the Dominican Republic?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Spanish is the official language. In major tourist areas, including Punta Cana, Puerto Plata, and Santo Domingo, English is widely spoken by resort staff, tour operators, and many local businesses. Learning a few Spanish phrases is always appreciated by locals."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is the best Dominican Republic destination for adventure?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Cabarete on the north coast is the adventure capital of the DR, renowned for kite surfing, windsurfing, and kayaking. Jarabacoa in the central mountains offers white-water rafting, zip-lining, and hiking. Samaná is ideal for eco-adventure with whale watching, waterfalls, and jungle trails."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can I drink the tap water in the Dominican Republic?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Tap water is not recommended for drinking. All resorts and hotels provide bottled water, and bottled water is inexpensive and widely available throughout the country. Use bottled water for drinking and brushing teeth."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What is there to do in Santo Domingo?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Santo Domingo's Zona Colonial is a UNESCO World Heritage Site with the oldest European cathedral, fortress, and university in the Americas. Beyond history, you'll find vibrant restaurants, merengue-filled nightclubs, botanical gardens, and a lively arts scene."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "When is whale watching season in Samaná?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The humpback whale watching season in Samaná Bay runs from mid-January through the end of March (the 2026 season opened January 16; check the ministry for 2027 dates). Thousands of humpback whales migrate to the warm bay to breed and give birth."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What food should I try in the Dominican Republic?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Must-try Dominican dishes include La Bandera (the national dish of rice, beans, and meat), Sancocho (hearty stew), Mofongo (mashed plantains), fresh ceviche, Tostones (fried plantains), and Tres Golpes — a classic breakfast of eggs, salami, and boiled plantains."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How many airports serve the Dominican Republic?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The Dominican Republic has several international airports. Punta Cana International Airport (PUJ) is the busiest, handling most tourist arrivals. Las Américas International Airport (SDQ) serves Santo Domingo. Gregorio Luperón International Airport (POP) serves Puerto Plata, and Samaná El Catey Airport (AZS) serves the Samaná Peninsula."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Do I need to fill out the e-Ticket before I travel?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. The Dominican Republic requires every traveler to complete the free electronic e-Ticket (a combined customs and migration form) for both arrival and departure. Complete it at eticket.migracion.gob.do before you reach the airline counter (the 72-hour advance rule no longer applies, per the official site as of December 2026) and keep the confirmation on your phone. The official page lists no separate tourist card; a US$20 departure tax is included in the airline ticket."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How much should I tip in the Dominican Republic?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Restaurant bills normally include an 18% ITBIS tax and a 10% legal service charge that is shared among staff. Many visitors add another 5–10% in cash for good service. At all-inclusive resorts, small cash tips for housekeeping, bartenders and servers are common and appreciated. Tour guides and drivers are usually tipped in cash at the end of the trip."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What plugs and voltage does the Dominican Republic use?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "The Dominican Republic uses 110–120 volts at 60 Hz with Type A and Type B plugs, the same as the United States and Canada. Visitors from North America usually do not need an adapter. Travelers from Europe and most other regions will need a plug adapter and should check that their devices accept 110 volts."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I get around between destinations in the Dominican Republic?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Long-distance air-conditioned coach companies such as Caribe Tours and Metro Tours connect Santo Domingo with Puerto Plata, Santiago, Samaná and other cities at modest fares. Private transfers and taxis are the simplest option from airports and resorts; agree on the fare before you ride. Renting a car gives the most freedom, but driving can be fast and unpredictable, so many first-time visitors prefer buses or drivers."
-          }
-        }
-      ]
+     "@type": "Question",
+     "name": "When is whale watching season in Samaná?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "From about mid-January to the end of March. The 2026 season opened on January 16. Dates for 2027 had not been confirmed when we checked in December 2026. Boats leave mainly from the town of Samaná; ask the operator to show its permit."
+     }
     },
     {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        {
-          "@type": "ListItem",
-          "position": 1,
-          "name": "Home",
-          "item": "https://dominicanrepublicvacationspots.com"
-        },
-        {
-          "@type": "ListItem",
-          "position": 2,
-          "name": "Top Destinations",
-          "item": "https://dominicanrepublicvacationspots.com/#destinations"
-        }
-      ]
+     "@type": "Question",
+     "name": "What food should I definitely try in the Dominican Republic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Start with La Bandera — the national lunch of white rice, red beans, stewed meat, and tostones. Order Sancocho on a cold mountain morning in Jarabacoa (it's a seven-meat stew and pure comfort). Try Tres Golpes for breakfast: boiled plantains, fried salami, eggs, and a slice of white cheese. Fresh seafood ceviche at a coastal shack beats anything you'll find in a resort restaurant. And mandatory: end every night with a Brugal rum on the rocks, slowly."
+     }
     },
     {
-      "@type": "Speakable",
-      "cssSelector": [
-        ".speakable",
-        ".quick-answer p"
-      ]
+     "@type": "Question",
+     "name": "How do I get from Punta Cana to Samaná?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "There is no quick public route. A private transfer or rental car is the simplest way, and it uses most of a day with stops. Some operators sell small-plane flights to El Catey (AZS), so ask for a current schedule. If you want both places, plan two bases instead of a day trip."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are the best day trips from Punta Cana?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Saona Island from Bayahibe is the classic (how the Saona trip works). Others are Altos de Chavón near La Romana, a beach day in Bayahibe, the Indigenous Eyes reserve in Punta Cana, and Santo Domingo, about two hours each way by road."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Can I drink the tap water in the Dominican Republic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No. Drink bottled or purified water, and use it to brush your teeth. Established hotels and restaurants normally use purified ice. Ask if you are unsure, especially in rural areas."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What are the best beaches in the Dominican Republic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "It depends on the day you want. Playa Bávaro for resort ease, Playa Rincón for a long wild beach in Samaná, Playa Bonita for a quiet stretch near Las Terrenas, Sosúa for calm snorkeling, and Kite Beach in Cabarete for wind."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Is the Dominican Republic good for families with kids?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes. Resorts in Punta Cana and Bayahibe have pools and children's programs, and Bayahibe's water is often calm. For older kids, look at snorkeling in Sosúa, rafting in Jarabacoa and the 27 waterfalls near Puerto Plata, where the usual minimum age is 8."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Do I need to fill out the e-Ticket before I travel?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Yes, if you arrive or leave on a commercial flight. Complete the free form at eticket.migracion.gob.do before you reach the airline counter, and keep the confirmation. Cruise, ferry and private-flight passengers are not required to use it, according to the official tourism page."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How much should I tip in the Dominican Republic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Restaurant bills normally include an 18% ITBIS tax and a 10% legal service charge that is shared among staff. Many visitors add another 5–10% in cash for good service. At all-inclusive resorts, small cash tips for housekeeping, bartenders and servers are common and appreciated. Tour guides and drivers are usually tipped in cash at the end of the trip."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "What plugs and voltage does the Dominican Republic use?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "The Dominican Republic uses 110–120 volts at 60 Hz with Type A and Type B plugs, the same as the United States and Canada. Visitors from North America usually do not need an adapter. Travelers from Europe and most other regions will need a plug adapter and should check that their devices accept 110 volts."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "How do I get around between destinations in the Dominican Republic?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Long-distance air-conditioned coach companies such as Caribe Tours and Metro Tours connect Santo Domingo with Puerto Plata, Santiago, Samaná and other cities at modest fares. Private transfers and taxis are the simplest option from airports and resorts; agree on the fare before you ride. Renting a car gives the most freedom, but driving can be fast and unpredictable, so many first-time visitors prefer buses or drivers."
+     }
     }
-  ]
+   ]
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://dominicanrepublicvacationspots.com"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Top Destinations",
+     "item": "https://dominicanrepublicvacationspots.com/#destinations"
+    }
+   ]
+  },
+  {
+   "@type": "ItemList",
+   "@id": "https://dominicanrepublicvacationspots.com/#bases",
+   "name": "Dominican Republic vacation spots compared",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Punta Cana"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Samaná Peninsula"
+    },
+    {
+     "@type": "ListItem",
+     "position": 3,
+     "name": "Santo Domingo"
+    },
+    {
+     "@type": "ListItem",
+     "position": 4,
+     "name": "Puerto Plata"
+    },
+    {
+     "@type": "ListItem",
+     "position": 5,
+     "name": "La Romana"
+    },
+    {
+     "@type": "ListItem",
+     "position": 6,
+     "name": "Cabarete"
+    },
+    {
+     "@type": "ListItem",
+     "position": 7,
+     "name": "Las Terrenas"
+    },
+    {
+     "@type": "ListItem",
+     "position": 8,
+     "name": "Jarabacoa"
+    }
+   ]
+  }
+ ]
 }
 </script>
 <style id="brand-2026">
@@ -1128,27 +1139,27 @@ header#top .logo-tagline{color:#0077b6!important}
     </div>
     <div class="logo-tagline">
       <span class="en-text">Your Ultimate Caribbean Travel Guide</span>
-      <span class="es-text">Tu Guía Definitiva del Caribe</span>
+      <span lang="es" class="es-text">Tu Guía Definitiva del Caribe</span>
     </div>
   </div>
 
   <div class="hero-content speakable">
     <h1 class="hero-headline">
-      <span class="en-text">Paradise Is Closer Than You Think</span>
-      <span class="es-text">El Paraíso Está Más Cerca de lo que Crees</span>
+      <span class="en-text">Dominican Republic Vacation Spots</span>
+      <span lang="es" class="es-text">Dónde vacacionar en República Dominicana</span>
     </h1>
     <p class="hero-sub">
-      <span class="en-text">White sand, whales, waterfalls and colonial streets, ranked for you.</span>
-      <span class="es-text">Arena blanca, ballenas, cascadas y calles coloniales, clasificadas para ti.</span>
+      <span class="en-text">Beach, whales, mountains or kites? Find your base in a minute.</span>
+      <span lang="es" class="es-text">¿Playa, ballenas, montaña o kites? Encuentra tu base en un minuto.</span>
     </p>
     <div class="hero-ctas">
-      <a href="#destinations" class="btn-primary">
-        <span class="en-text">🗺️ Explore Destinations</span>
-        <span class="es-text">🗺️ Explorar Destinos</span>
+      <a href="/where-to-stay-in-dominican-republic/" class="btn-primary">
+        <span class="en-text">🗺️ Where Should I Stay?</span>
+        <span lang="es" class="es-text">🗺️ ¿Dónde me quedo?</span>
       </a>
-      <a href="#planner" class="btn-secondary">
-        <span class="en-text">🌊 Plan My Trip</span>
-        <span class="es-text">🌊 Planificar Mi Viaje</span>
+      <a href="/best-time-to-visit-dominican-republic/" class="btn-secondary">
+        <span class="en-text">🌊 Pick My Month</span>
+        <span lang="es" class="es-text">🌊 Escoger el mes</span>
       </a>
     </div>
   </div>
@@ -1169,48 +1180,47 @@ header#top .logo-tagline{color:#0077b6!important}
 <div style="max-width:1100px; margin:0 auto; padding:0 24px; position:relative; z-index:20; margin-top:-60px;">
   <div class="quick-answer">
     <h2 data-lang="en">🌴 Quick Answer: Best Dominican Republic Vacation Spots</h2>
-    <h2 data-lang="es" style="display:none;">🌴 Respuesta Rápida: Mejores Destinos en la República Dominicana</h2>
-    <p class="speakable" data-lang="en">The top Dominican Republic vacation spots are: <strong>Punta Cana</strong> (beaches &amp; resorts), <strong>Santo Domingo</strong> (colonial history), <strong>Samaná</strong> (whale watching &amp; waterfalls), <strong>Puerto Plata</strong> (north coast adventure), <strong>La Romana</strong> (luxury &amp; culture), <strong>Cabarete</strong> (water sports), <strong>Las Terrenas</strong> (cosmopolitan beach town), and <strong>Jarabacoa</strong> (mountain adventures). Best time to visit: December–April.</p>
-    <p class="speakable" data-lang="es" style="display:none;">Los mejores destinos vacacionales de la República Dominicana son: <strong>Punta Cana</strong> (playas y resorts), <strong>Santo Domingo</strong> (historia colonial), <strong>Samaná</strong> (ballenas y cascadas), <strong>Puerto Plata</strong> (aventura costera norte), <strong>La Romana</strong> (lujo y cultura), <strong>Cabarete</strong> (deportes acuáticos), <strong>Las Terrenas</strong> (pueblo costero cosmopolita), y <strong>Jarabacoa</strong> (aventuras de montaña). Mejor época para visitar: diciembre–abril.</p>
+    <h2 lang="es" data-lang="es" style="display:none;">🌴 Respuesta Rápida: Mejores Destinos en la República Dominicana</h2>
+    <p class="speakable" data-lang="en">The top Dominican Republic vacation spots are: <strong>Punta Cana</strong> (beaches &amp; resorts), <strong>Santo Domingo</strong> (colonial history), <strong>Samaná</strong> (whale watching &amp; waterfalls), <strong>Puerto Plata</strong> (north coast adventure), <strong>La Romana</strong> (luxury &amp; culture), <strong>Cabarete</strong> (water sports), <strong>Las Terrenas</strong> (cosmopolitan beach town), and <strong>Jarabacoa</strong> (mountain adventures). The most popular months are <a href="/best-time-to-visit-dominican-republic/">December to April</a>.</p>
+    <p lang="es" class="speakable" data-lang="es" style="display:none;">Los mejores destinos vacacionales de la República Dominicana son: <strong>Punta Cana</strong> (playas y resorts), <strong>Santo Domingo</strong> (historia colonial), <strong>Samaná</strong> (ballenas y cascadas), <strong>Puerto Plata</strong> (aventura costera norte), <strong>La Romana</strong> (lujo y cultura), <strong>Cabarete</strong> (deportes acuáticos), <strong>Las Terrenas</strong> (pueblo costero cosmopolita), y <strong>Jarabacoa</strong> (aventuras de montaña). Mejor época para visitar: diciembre–abril.</p>
   </div>
 </div>
 
 <!-- ===== STATS STRIP ===== -->
 <div class="stats-strip">
   <div class="stats-inner">
-    <div class="stat"><h3>10M+</h3><p data-lang="en">Annual Visitors</p><p data-lang="es" style="display:none;">Visitantes Anuales</p></div>
-    <div class="stat"><h3>800mi</h3><p data-lang="en">Of Coastline</p><p data-lang="es" style="display:none;">De Costas</p></div>
-    <div class="stat"><h3>#1</h3><p data-lang="en">Caribbean Destination</p><p data-lang="es" style="display:none;">Destino del Caribe</p></div>
-    <div class="stat"><h3>75°F</h3><p data-lang="en">Year-Round Average</p><p data-lang="es" style="display:none;">Temperatura Media Anual</p></div>
-    <div class="stat"><h3>19</h3><p data-lang="en">National Parks</p><p data-lang="es" style="display:none;">Parques Nacionales</p></div>
+    <div class="stat"><h3>8</h3><p data-lang="en">Bases Compared</p><p lang="es" data-lang="es" style="display:none;">Destinos comparados</p></div>
+    <div class="stat"><h3>11.1M</h3><p data-lang="en">Visitors, Jan&ndash;Nov 2026 (<a href="https://eldinero.com.do/391309/republica-dominicana-supera-los-11-millones-de-visitantes-en-enero-noviembre-de-2026/" target="_blank" rel="noopener" style="color:inherit">elDinero</a>)</p><p lang="es" data-lang="es" style="display:none;">Visitantes, ene.&ndash;nov. 2026 (<a href="https://eldinero.com.do/391309/republica-dominicana-supera-los-11-millones-de-visitantes-en-enero-noviembre-de-2026/" target="_blank" rel="noopener" style="color:inherit">elDinero</a>)</p></div>
+    <div class="stat"><h3>Dec&ndash;Apr</h3><p data-lang="en">Most Popular Months</p><p lang="es" data-lang="es" style="display:none;">Meses más buscados</p></div>
+    <div class="stat"><h3>Jan&ndash;Mar</h3><p data-lang="en">Whale Season in Samaná</p><p lang="es" data-lang="es" style="display:none;">Ballenas en Samaná</p></div>
   </div>
 </div>
 
 <!-- ===== DESTINATIONS ===== -->
 <section id="destinations">
-  <div class="section-label" data-lang="en">Top Ranked Destinations</div>
-  <div class="section-label" data-lang="es" style="display:none;">Destinos Mejor Clasificados</div>
+  <div class="section-label" data-lang="en">Our Editorial Picks</div>
+  <div lang="es" class="section-label" data-lang="es" style="display:none;">Nuestra selección editorial</div>
   <h2 class="section-title" data-lang="en">The 8 Best Vacation Spots in the Dominican Republic</h2>
-  <h2 class="section-title" data-lang="es" style="display:none;">Los 8 Mejores Destinos Vacacionales de la República Dominicana</h2>
-  <p class="section-intro" data-lang="en">We've done the research, walked the beaches, and ranked the destinations so you don't have to debate for hours. Whether you want all-inclusive luxury, raw jungle adventure, or a romantic colonial escape, here's where to go — and why.</p>
-  <p class="section-intro" data-lang="es" style="display:none;">Hemos investigado, recorrido las playas y clasificado los destinos para que no tengas que debatir durante horas. Ya sea que quieras lujo con todo incluido, aventura selvática o un escape colonial romántico, aquí está a dónde ir — y por qué.</p>
+  <h2 lang="es" class="section-title" data-lang="es" style="display:none;">Los 8 Mejores Destinos Vacacionales de la República Dominicana</h2>
+  <p class="section-intro" data-lang="en">Eight bases, what each does best and who should skip it. The order is our editorial pick, not a measured ranking. If you already know your trip style, the <a href="/where-to-stay-in-dominican-republic/">where-to-stay chooser</a> is quicker.</p>
+  <p lang="es" class="section-intro" data-lang="es" style="display:none;">Ocho destinos, lo que mejor hace cada uno y para quién no es. El orden es nuestra selección editorial, no una medición.</p>
 
   <div class="destinations-grid">
 
     <!-- 1: Punta Cana -->
     <div class="dest-card">
-      <div class="dest-rank">#1 RANKED</div>
-      <img class="dest-img"
-        src="https://raw.githubusercontent.com/seniorhelper/dominicanrepublicvacationspots.com/main/images/Dominican-republic-vacation-spots.jpg"
+      <div class="dest-rank">#1</div>
+      <img class="dest-img" loading="lazy"
+        src="/images/Dominican-republic-vacation-spots.webp"
         alt="Punta Cana beach Dominican Republic"
         onerror="this.outerHTML='<div class=\'dest-img-placeholder\' style=\'background:linear-gradient(135deg,#0077b6,#00b4d8)\'>🏖️</div>'"
       >
       <div class="dest-body">
         <div class="dest-badge">🏆 Most Popular</div>
         <h3 data-lang="en">Punta Cana</h3>
-        <h3 data-lang="es" style="display:none;">Punta Cana</h3>
-        <p data-lang="en">The crown jewel of Dominican tourism. Punta Cana's Bávaro Beach stretches for miles of coconut palms and turquoise Atlantic water. World-class all-inclusive resorts, championship golf, and easy access to Isla Saona make it the DR's most complete vacation package. Perfect for first-timers, couples, and families alike.</p>
-        <p data-lang="es" style="display:none;">La joya de la corona del turismo dominicano. La Playa Bávaro en Punta Cana se extiende por millas de palmeras de coco y aguas turquesas. Resorts todo incluido de clase mundial, golf de campeonato y acceso fácil a Isla Saona lo hacen la opción más completa del país.</p>
+        <h3 lang="es" data-lang="es" style="display:none;">Punta Cana</h3>
+        <p data-lang="en">The easy choice for a resort week. Bávaro's long beach is backed by palms and lined with all-inclusive hotels, and the airport is close. Skip it if you want a walkable town. Sargassum seaweed can be heavy here in spring and summer.</p>
+        <p lang="es" data-lang="es" style="display:none;">La opción fácil para una semana de resort. La playa de Bávaro es larga, con palmeras y hoteles todo incluido, y el aeropuerto queda cerca. No es tu sitio si quieres un pueblo para caminar. En primavera y verano puede llegar bastante sargazo.</p>
         <ul class="dest-highlights">
           <li>🌊 Bávaro Beach</li>
           <li>⛳ Golf</li>
@@ -1219,23 +1229,23 @@ header#top .logo-tagline{color:#0077b6!important}
           <li>🏝️ Isla Saona Day Trip</li>
         </ul>
         <a href="https://www.godominicanrepublic.com/destinations/punta-cana" target="_blank" rel="noopener" class="dest-cta" data-lang="en">Explore Punta Cana →</a>
-        <a href="https://www.godominicanrepublic.com/destinations/punta-cana" target="_blank" rel="noopener" class="dest-cta" data-lang="es" style="display:none;">Explorar Punta Cana →</a>
+        <a lang="es" href="https://www.godominicanrepublic.com/destinations/punta-cana" target="_blank" rel="noopener" class="dest-cta" data-lang="es" style="display:none;">Explorar Punta Cana →</a>
       </div>
     </div>
 
     <!-- 2: Samaná -->
     <div class="dest-card">
-      <div class="dest-rank">#2 RANKED</div>
-      <img class="dest-img"
-        src="https://raw.githubusercontent.com/seniorhelper/dominicanrepublicvacationspots.com/main/images/dominican-republic-resorts.jpg"
+      <div class="dest-rank">#2</div>
+      <img class="dest-img" loading="lazy"
+        src="/images/dominican-republic-resorts.webp"
         alt="Samaná Peninsula Dominican Republic"
         onerror="this.outerHTML='<div class=\'dest-img-placeholder\' style=\'background:linear-gradient(135deg,#2d6a4f,#52b788)\'>🌿</div>'"
       >
       <div class="dest-body">
         <div class="dest-badge">🐋 Nature Paradise</div>
         <h3>Samaná Peninsula</h3>
-        <p data-lang="en">For those who want the DR less filtered. Samaná offers Playa Rincón — repeatedly voted one of the world's top beaches — plus the thunderous Cascada El Limón waterfall, and the unforgettable spectacle of thousands of humpback whales breaching in the bay from January through March. This is the DR's soul.</p>
-        <p data-lang="es" style="display:none;">Para quienes quieren la RD sin filtros. Samaná ofrece Playa Rincón — votada repetidamente entre las mejores playas del mundo — la cascada El Limón y el espectáculo de miles de ballenas jorobadas de enero a marzo.</p>
+        <p data-lang="en">Green hills, wild beaches such as Playa Rincón, the El Limón waterfall and humpback whales in the bay from about mid-January to late March. Distances are slow, so stay at least three nights. <a href="https://dominicanrepublicplacestovisit.com/samana-peninsula/">Read the Samaná Peninsula guide</a>.</p>
+        <p lang="es" data-lang="es" style="display:none;">Lomas verdes, playas como Rincón, el salto El Limón y ballenas jorobadas en la bahía de mediados de enero a finales de marzo. Los trayectos son lentos: quédate por lo menos tres noches.</p>
         <ul class="dest-highlights">
           <li>🐋 Whale Watching</li>
           <li>🌊 Playa Rincón</li>
@@ -1243,24 +1253,24 @@ header#top .logo-tagline{color:#0077b6!important}
           <li>🚣 Kayaking</li>
         </ul>
         <a href="https://www.godominicanrepublic.com/destinations/samana" target="_blank" rel="noopener" class="dest-cta" data-lang="en">Explore Samaná →</a>
-        <a href="https://www.godominicanrepublic.com/destinations/samana" target="_blank" rel="noopener" class="dest-cta" data-lang="es" style="display:none;">Explorar Samaná →</a>
+        <a lang="es" href="https://www.godominicanrepublic.com/destinations/samana" target="_blank" rel="noopener" class="dest-cta" data-lang="es" style="display:none;">Explorar Samaná →</a>
       </div>
     </div>
 
     <!-- 3: Santo Domingo -->
     <div class="dest-card">
-      <div class="dest-rank">#3 RANKED</div>
-      <img class="dest-img"
-        src="https://raw.githubusercontent.com/seniorhelper/dominicanrepublicvacationspots.com/main/images/dominican-republic-vacation-spots-favicon.png"
+      <div class="dest-rank">#3</div>
+      <img class="dest-img" loading="lazy"
+        src="/images/dominican-republic-vacation-spots-favicon.webp"
         alt="Santo Domingo colonial zone"
         onerror="this.outerHTML='<div class=\'dest-img-placeholder\' style=\'background:linear-gradient(135deg,#8B4513,#cd853f)\'>🏛️</div>'"
       >
       <div class="dest-body">
         <div class="dest-badge">🏛️ History &amp; Culture</div>
         <h3 data-lang="en">Santo Domingo</h3>
-        <h3 data-lang="es" style="display:none;">Santo Domingo</h3>
-        <p data-lang="en">The oldest European city in the Americas, and still one of its most electric. The cobblestone Zona Colonial contains the first cathedral, first university, and first European fortress built in the New World — all a UNESCO World Heritage Site. By night, merengue spills from every corner into a restaurant-and-nightclub scene unlike anything else in the Caribbean.</p>
-        <p data-lang="es" style="display:none;">La ciudad europea más antigua de América y todavía una de las más vibrantes. La Zona Colonial es Patrimonio Mundial de la UNESCO y alberga la primera catedral, universidad y fortaleza del Nuevo Mundo. De noche, el merengue llena las calles con una energía inigualable.</p>
+        <h3 lang="es" data-lang="es" style="display:none;">Santo Domingo</h3>
+        <p data-lang="en">The oldest permanent European settlement in the Americas, with a walkable UNESCO-listed Colonial City. Come for history, food and nights out, not for a beach at the door. <a href="https://dominicanrepublicplacestovisit.com/santo-domingo-colonial-zone/">Follow a half-day Zona Colonial walk</a>.</p>
+        <p lang="es" data-lang="es" style="display:none;">El asentamiento europeo permanente más antiguo de América, con una Ciudad Colonial que es Patrimonio de la UNESCO y se recorre a pie. Ven por la historia, la comida y la noche, no por la playa.</p>
         <ul class="dest-highlights">
           <li>🏰 Zona Colonial</li>
           <li>🎶 Merengue Nightlife</li>
@@ -1268,23 +1278,23 @@ header#top .logo-tagline{color:#0077b6!important}
           <li>🎨 Museums</li>
         </ul>
         <a href="https://whc.unesco.org/en/list/526" target="_blank" rel="noopener" class="dest-cta" data-lang="en">Explore Santo Domingo →</a>
-        <a href="https://whc.unesco.org/en/list/526" target="_blank" rel="noopener" class="dest-cta" data-lang="es" style="display:none;">Explorar Santo Domingo →</a>
+        <a lang="es" href="https://whc.unesco.org/en/list/526" target="_blank" rel="noopener" class="dest-cta" data-lang="es" style="display:none;">Explorar Santo Domingo →</a>
       </div>
     </div>
 
     <!-- 4: Puerto Plata -->
     <div class="dest-card">
-      <div class="dest-rank">#4 RANKED</div>
-      <img class="dest-img"
-        src="https://raw.githubusercontent.com/seniorhelper/dominicanrepublicvacationspots.com/main/images/dominican-republic-sunset.jpg"
+      <div class="dest-rank">#4</div>
+      <img class="dest-img" loading="lazy"
+        src="/images/dominican-republic-sunset.webp"
         alt="Puerto Plata Dominican Republic"
         onerror="this.outerHTML='<div class=\'dest-img-placeholder\' style=\'background:linear-gradient(135deg,#ff6b6b,#ffd60a)\'>🌅</div>'"
       >
       <div class="dest-body">
         <div class="dest-badge">⛷️ Adventure Hub</div>
         <h3>Puerto Plata</h3>
-        <p data-lang="en">The north coast's crown, Puerto Plata blends Victorian-era gingerbread architecture with Atlantic wave power. The Isabel de Torres cable car has been out of service since mid-2024 (a replacement is reported for 2028), but the Amber Coast still delivers: surf down in Cabarete or dive alongside historic shipwrecks at Sosúa. Fort San Felipe, built in 1564, guards the harbor still.</p>
-        <p data-lang="es" style="display:none;">La joya de la costa norte combina arquitectura victoriana con el poder de las olas del Atlántico. El teleférico de Isabel de Torres está fuera de servicio desde mediados de 2024; aun así, surfea en Cabarete o bucea junto a naufragios históricos en Sosúa.</p>
+        <p data-lang="en">A working city with a Victorian old town, a 16th-century fort and the 27 waterfalls of Damajagua close by. The Isabel de Torres cable car is closed until a planned reopening in early 2028. <a href="https://thingstodoinpuertoplata.com/">See things to do in Puerto Plata</a>.</p>
+        <p lang="es" data-lang="es" style="display:none;">Una ciudad con centro victoriano, una fortaleza del siglo XVI y los 27 Charcos de Damajagua cerca. El teleférico está cerrado; la reapertura está prevista para principios de 2028.</p>
         <ul class="dest-highlights">
           <li>🌊 27 Waterfalls</li>
           <li>🏄 Surfing</li>
@@ -1292,47 +1302,47 @@ header#top .logo-tagline{color:#0077b6!important}
           <li>🏰 Fort San Felipe</li>
         </ul>
         <a href="https://www.godominicanrepublic.com/destinations/puerto-plata" target="_blank" rel="noopener" class="dest-cta" data-lang="en">Explore Puerto Plata →</a>
-        <a href="https://www.godominicanrepublic.com/destinations/puerto-plata" target="_blank" rel="noopener" class="dest-cta" data-lang="es" style="display:none;">Explorar Puerto Plata →</a>
+        <a lang="es" href="https://www.godominicanrepublic.com/destinations/puerto-plata" target="_blank" rel="noopener" class="dest-cta" data-lang="es" style="display:none;">Explorar Puerto Plata →</a>
       </div>
     </div>
 
     <!-- 5: La Romana -->
     <div class="dest-card">
-      <div class="dest-rank">#5 RANKED</div>
-      <img class="dest-img"
-        src="https://raw.githubusercontent.com/seniorhelper/dominicanrepublicvacationspots.com/main/images/entertainment-dominican-republic.jpg"
+      <div class="dest-rank">#5</div>
+      <img class="dest-img" loading="lazy"
+        src="/images/entertainment-dominican-republic.webp"
         alt="La Romana and Altos de Chavon"
         onerror="this.outerHTML='<div class=\'dest-img-placeholder\' style=\'background:linear-gradient(135deg,#6a0dad,#c77dff)\'>🎭</div>'"
       >
       <div class="dest-body">
         <div class="dest-badge">💎 Luxury &amp; Culture</div>
         <h3>La Romana</h3>
-        <p data-lang="en">La Romana is the DR's quiet sophisticate. Altos de Chavón — a meticulously recreated 16th-century Mediterranean village perched above the Chavón River — houses artists, galleries, and an 5,000-seat Greek amphitheater where Frank Sinatra once performed. Nearby Catalina Island offers world-class snorkeling, and Casa de Campo remains one of the hemisphere's finest luxury resort complexes.</p>
-        <p data-lang="es" style="display:none;">La Romana es la sofisticada discreta de la RD. Altos de Chavón — una réplica de pueblo mediterráneo del siglo XVI — alberga artistas, galerías y un anfiteatro griego. La Isla Catalina ofrece snórkel de clase mundial y Casa de Campo es uno de los complejos turísticos de lujo más finos del hemisferio.</p>
+        <p data-lang="en">La Romana is the DR's quiet sophisticate. Altos de Chavón — a meticulously recreated 16th-century Mediterranean village perched above the Chavón River — houses artists, galleries, and a 5,000-seat Greek amphitheater where Frank Sinatra once performed. Nearby Catalina Island is a popular snorkeling trip, and Casa de Campo is a large luxury resort with golf.</p>
+        <p lang="es" data-lang="es" style="display:none;">La Romana es la sofisticada discreta de la RD. Altos de Chavón — una réplica de pueblo mediterráneo del siglo XVI — alberga artistas, galerías y un anfiteatro griego. La isla Catalina es una excursión popular de snorkel y Casa de Campo es un resort grande de lujo con golf.</p>
         <ul class="dest-highlights">
           <li>🏛️ Altos de Chavón</li>
           <li>🏝️ Catalina Island</li>
-          <li>🏌️ World-Class Golf</li>
+          <li>🏌️ Golf</li>
           <li>🤿 Snorkeling</li>
         </ul>
         <a href="https://www.godominicanrepublic.com/destinations/la-romana" target="_blank" rel="noopener" class="dest-cta" data-lang="en">Explore La Romana →</a>
-        <a href="https://www.godominicanrepublic.com/destinations/la-romana" target="_blank" rel="noopener" class="dest-cta" data-lang="es" style="display:none;">Explorar La Romana →</a>
+        <a lang="es" href="https://www.godominicanrepublic.com/destinations/la-romana" target="_blank" rel="noopener" class="dest-cta" data-lang="es" style="display:none;">Explorar La Romana →</a>
       </div>
     </div>
 
     <!-- 6: Cabarete -->
     <div class="dest-card">
-      <div class="dest-rank">#6 RANKED</div>
-      <img class="dest-img"
-        src="https://raw.githubusercontent.com/seniorhelper/dominicanrepublicvacationspots.com/main/images/kite-surfing-dominican-republic.jpg"
+      <div class="dest-rank">#6</div>
+      <img class="dest-img" loading="lazy"
+        src="/images/kite-surfing-dominican-republic.webp"
         alt="Kite surfing Cabarete Dominican Republic"
         onerror="this.outerHTML='<div class=\'dest-img-placeholder\' style=\'background:linear-gradient(135deg,#023e8a,#00b4d8)\'>🪁</div>'"
       >
       <div class="dest-body">
         <div class="dest-badge">🪁 Adrenaline Capital</div>
         <h3>Cabarete</h3>
-        <p data-lang="en">Cabarete doesn't ask if you want adventure — it just assumes you do. Globally recognized as one of the top kite surfing and windsurfing destinations on Earth, the steady trade winds that roll off the Atlantic make this small north-coast town a magnet for riders from every corner of the world. Between sessions, the beach bar scene hits different when you've earned it.</p>
-        <p data-lang="es" style="display:none;">Cabarete no pregunta si quieres aventura — simplemente lo asume. Reconocido mundialmente como uno de los mejores destinos de kitesurf y windsurf, los vientos alisios del Atlántico hacen de este pueblo costero un imán para deportistas de todo el mundo.</p>
+        <p data-lang="en">A small beach town built around wind. Kiters get well over 200 days a year according to <a href="https://www.ikointl.com/destinations/kitesurfing-dominican-republic/spots/cabarete" target="_blank" rel="noopener">IKO</a>, surfers have Playa Encuentro, and evenings happen on the sand. <a href="https://cabaretebeachdominicanrepublic.com/">Open the Cabarete Beach guide</a>.</p>
+        <p lang="es" data-lang="es" style="display:none;">Un pueblo de playa hecho para el viento. Según la <a href="https://www.ikointl.com/destinations/kitesurfing-dominican-republic/spots/cabarete" target="_blank" rel="noopener">IKO</a> hay más de 200 días de kite al año, el surf está en Playa Encuentro y la noche se vive en la arena.</p>
         <ul class="dest-highlights">
           <li>🪁 Kite Surfing</li>
           <li>🏄 Windsurfing</li>
@@ -1340,23 +1350,23 @@ header#top .logo-tagline{color:#0077b6!important}
           <li>🍹 Beach Bars</li>
         </ul>
         <a href="https://www.godominicanrepublic.com/destinations/puerto-plata" target="_blank" rel="noopener" class="dest-cta" data-lang="en">Explore Cabarete →</a>
-        <a href="https://www.godominicanrepublic.com/destinations/puerto-plata" target="_blank" rel="noopener" class="dest-cta" data-lang="es" style="display:none;">Explorar Cabarete →</a>
+        <a lang="es" href="https://www.godominicanrepublic.com/destinations/puerto-plata" target="_blank" rel="noopener" class="dest-cta" data-lang="es" style="display:none;">Explorar Cabarete →</a>
       </div>
     </div>
 
     <!-- 7: Las Terrenas -->
     <div class="dest-card">
-      <div class="dest-rank">#7 RANKED</div>
-      <img class="dest-img"
-        src="https://raw.githubusercontent.com/seniorhelper/dominicanrepublicvacationspots.com/main/images/swimming-dominican-republic-beaches.png"
+      <div class="dest-rank">#7</div>
+      <img class="dest-img" loading="lazy"
+        src="/images/swimming-dominican-republic-beaches.webp"
         alt="Las Terrenas beach Dominican Republic"
         onerror="this.outerHTML='<div class=\'dest-img-placeholder\' style=\'background:linear-gradient(135deg,#52b788,#95d5b2)\'>🏊</div>'"
       >
       <div class="dest-body">
         <div class="dest-badge">🌍 Cosmopolitan Beach</div>
         <h3>Las Terrenas</h3>
-        <p data-lang="en">Part French Riviera, part Dominican fishing village, and entirely its own thing. Las Terrenas on the Samaná Peninsula has grown into the DR's most cosmopolitan beach town — part of its expat community traces back decades — with French bakeries beside colmados, Italian gelato shops next to frío-frío carts. The nearby El Salto del Limón waterfall is a bucket-list half-day trip.</p>
-        <p data-lang="es" style="display:none;">Parte Riviera Francesa, parte pueblo pesquero dominicano. Las Terrenas en la Península de Samaná se ha convertido en el pueblo costero más cosmopolita de la RD, con panaderías francesas junto a colmados e heladerías italianas. La cascada El Limón está a solo media jornada.</p>
+        <p data-lang="en">Part French Riviera, part Dominican fishing village, and entirely its own thing. Las Terrenas on the Samaná Peninsula has grown into a cosmopolitan beach town — part of its expat community traces back decades — with French bakeries beside colmados, Italian gelato shops next to frío-frío carts. The nearby El Salto del Limón waterfall is a bucket-list half-day trip.</p>
+        <p lang="es" data-lang="es" style="display:none;">Parte Riviera Francesa, parte pueblo pesquero dominicano. Las Terrenas en la Península de Samaná se ha convertido en un pueblo costero cosmopolita, con panaderías francesas junto a colmados e heladerías italianas. La cascada El Limón está a solo media jornada.</p>
         <ul class="dest-highlights">
           <li>🥐 Cafés &amp; Cuisine</li>
           <li>🏖️ Playa Bonita</li>
@@ -1364,23 +1374,23 @@ header#top .logo-tagline{color:#0077b6!important}
           <li>🎶 Nightlife</li>
         </ul>
         <a href="https://www.godominicanrepublic.com/destinations/las-terrenas" target="_blank" rel="noopener" class="dest-cta" data-lang="en">Explore Las Terrenas →</a>
-        <a href="https://www.godominicanrepublic.com/destinations/las-terrenas" target="_blank" rel="noopener" class="dest-cta" data-lang="es" style="display:none;">Explorar Las Terrenas →</a>
+        <a lang="es" href="https://www.godominicanrepublic.com/destinations/las-terrenas" target="_blank" rel="noopener" class="dest-cta" data-lang="es" style="display:none;">Explorar Las Terrenas →</a>
       </div>
     </div>
 
     <!-- 8: Jarabacoa -->
     <div class="dest-card">
-      <div class="dest-rank">#8 RANKED</div>
-      <img class="dest-img"
-        src="https://raw.githubusercontent.com/seniorhelper/dominicanrepublicvacationspots.com/main/images/vacation-to-dominican-republic.jpg"
+      <div class="dest-rank">#8</div>
+      <img class="dest-img" loading="lazy"
+        src="/images/vacation-to-dominican-republic.webp"
         alt="Jarabacoa mountain adventure Dominican Republic"
         onerror="this.outerHTML='<div class=\'dest-img-placeholder\' style=\'background:linear-gradient(135deg,#1b4332,#40916c)\'>⛰️</div>'"
       >
       <div class="dest-body">
         <div class="dest-badge">⛰️ Mountain Escape</div>
         <h3>Jarabacoa</h3>
-        <p data-lang="en">Most people don't expect mountains when they book a Dominican vacation. Jarabacoa changes everything. Nestled at 1,700 feet in the Cordillera Central, this "City of Eternal Spring" stays in the refreshing 70s year-round. White-water rafting on the Yaque del Norte River, zip-lining over cloud forests, and hiking to three of the island's most dramatic waterfalls make it the DR's ultimate adventure inland.</p>
-        <p data-lang="es" style="display:none;">La mayoría no espera montañas en sus vacaciones dominicanas. Jarabacoa lo cambia todo. Ubicada a 1,700 pies en la Cordillera Central, esta "Ciudad de la Eterna Primavera" tiene un clima fresco todo el año. Rafting, tirolesa sobre bosques nubosos y cascadas espectaculares.</p>
+        <p data-lang="en">A mountain town with cool nights, in the 61 to 77&deg;F range according to the <a href="https://www.godominicanrepublic.com/destinations/jarabacoa" target="_blank" rel="noopener">official tourism site</a>. Raft the Yaque del Norte, see the Jimenoa and Baiguate falls, or start a Pico Duarte hike. <a href="https://dominicanrepublicplacestovisit.com/jarabacoa/">Read the Jarabacoa guide</a>.</p>
+        <p lang="es" data-lang="es" style="display:none;">Un pueblo de montaña con noches frescas, entre 16 y 25 &deg;C según el <a href="https://www.godominicanrepublic.com/destinations/jarabacoa" target="_blank" rel="noopener">sitio oficial de turismo</a>. Haz rafting en el Yaque del Norte, visita los saltos de Jimenoa y Baiguate o sube al Pico Duarte.</p>
         <ul class="dest-highlights">
           <li>🚣 White-Water Rafting</li>
           <li>🧗 Hiking</li>
@@ -1388,7 +1398,7 @@ header#top .logo-tagline{color:#0077b6!important}
           <li>❄️ Cool Climate</li>
         </ul>
         <a href="https://www.godominicanrepublic.com/destinations/jarabacoa" target="_blank" rel="noopener" class="dest-cta" data-lang="en">Explore Jarabacoa →</a>
-        <a href="https://www.godominicanrepublic.com/destinations/jarabacoa" target="_blank" rel="noopener" class="dest-cta" data-lang="es" style="display:none;">Explorar Jarabacoa →</a>
+        <a lang="es" href="https://www.godominicanrepublic.com/destinations/jarabacoa" target="_blank" rel="noopener" class="dest-cta" data-lang="es" style="display:none;">Explorar Jarabacoa →</a>
       </div>
     </div>
 
@@ -1398,7 +1408,7 @@ header#top .logo-tagline{color:#0077b6!important}
 <!-- ===== TRIP PLANNER ===== -->
 <div style="background: linear-gradient(135deg, #e0f7fa 0%, #fff8e7 100%); padding: 70px 24px;" id="planner">
   
-<section class="egx" aria-label="Check hotels in your favorite spot">
+<section id="hotel-search" class="egx" aria-label="Check hotels in your favorite spot">
   <h2>Check hotels in your favorite spot</h2>
   <p>Search Punta Cana, Puerto Plata, Cabarete, Las Terrenas, La Romana or Santo Domingo for your travel dates.</p>
   <div class="eg-widget" data-widget="search" data-program="us-expedia" data-lobs="stays" data-network="pz" data-camref="1100l5QSrc" data-pubref="drvs-spots"></div>
@@ -1406,32 +1416,32 @@ header#top .logo-tagline{color:#0077b6!important}
 </section>
 <section style="padding:0; max-width:900px;">
     <div class="section-label" data-lang="en">Interactive Trip Planner</div>
-    <div class="section-label" data-lang="es" style="display:none;">Planificador de Viaje Interactivo</div>
+    <div lang="es" class="section-label" data-lang="es" style="display:none;">Planificador de Viaje Interactivo</div>
     <h2 class="section-title" data-lang="en">What Kind of Traveler Are You?</h2>
-    <h2 class="section-title" data-lang="es" style="display:none;">¿Qué Tipo de Viajero Eres?</h2>
+    <h2 lang="es" class="section-title" data-lang="es" style="display:none;">¿Qué Tipo de Viajero Eres?</h2>
     <p class="section-intro" data-lang="en">Tell us your vibe — we'll tell you exactly where to go and what to do. No travel agent required.</p>
-    <p class="section-intro" data-lang="es" style="display:none;">Dinos tu estilo — te diremos exactamente adónde ir y qué hacer. Sin agente de viajes.</p>
+    <p lang="es" class="section-intro" data-lang="es" style="display:none;">Dinos tu estilo — te diremos exactamente adónde ir y qué hacer. Sin agente de viajes.</p>
 
     <div class="planner-wrap">
       <div class="planner-steps">
-        <div class="planner-step" onclick="showPlan('beach')"><span>🏖️</span><span class="en-text">Beach &amp; Relax</span><span class="es-text">Playa y Relax</span></div>
-        <div class="planner-step" onclick="showPlan('adventure')"><span>🧗</span><span class="en-text">Adventure</span><span class="es-text">Aventura</span></div>
-        <div class="planner-step" onclick="showPlan('culture')"><span>🏛️</span><span class="en-text">History &amp; Culture</span><span class="es-text">Historia y Cultura</span></div>
-        <div class="planner-step" onclick="showPlan('romantic')"><span>💑</span><span class="en-text">Romantic Getaway</span><span class="es-text">Escapada Romántica</span></div>
-        <div class="planner-step" onclick="showPlan('family')"><span>👨‍👩‍👧‍👦</span><span class="en-text">Family Fun</span><span class="es-text">Familia</span></div>
-        <div class="planner-step" onclick="showPlan('luxury')"><span>💎</span><span class="en-text">Luxury</span><span class="es-text">Lujo</span></div>
+        <div class="planner-step" onclick="showPlan('beach')"><span>🏖️</span><span class="en-text">Beach &amp; Relax</span><span lang="es" class="es-text">Playa y Relax</span></div>
+        <div class="planner-step" onclick="showPlan('adventure')"><span>🧗</span><span class="en-text">Adventure</span><span lang="es" class="es-text">Aventura</span></div>
+        <div class="planner-step" onclick="showPlan('culture')"><span>🏛️</span><span class="en-text">History &amp; Culture</span><span lang="es" class="es-text">Historia y Cultura</span></div>
+        <div class="planner-step" onclick="showPlan('romantic')"><span>💑</span><span class="en-text">Romantic Getaway</span><span lang="es" class="es-text">Escapada Romántica</span></div>
+        <div class="planner-step" onclick="showPlan('family')"><span>👨‍👩‍👧‍👦</span><span class="en-text">Family Fun</span><span lang="es" class="es-text">Familia</span></div>
+        <div class="planner-step" onclick="showPlan('luxury')"><span>💎</span><span class="en-text">Luxury</span><span lang="es" class="es-text">Lujo</span></div>
       </div>
       <div class="planner-result" id="planner-result">
         <h4 data-lang="en">👆 Pick your travel style above to get your personalized DR itinerary</h4>
-        <h4 data-lang="es" style="display:none;">👆 Elige tu estilo de viaje arriba para obtener tu itinerario personalizado en la RD</h4>
+        <h4 lang="es" data-lang="es" style="display:none;">👆 Elige tu estilo de viaje arriba para obtener tu itinerario personalizado en la RD</h4>
       </div>
       <div style="margin-top:20px; padding:18px 22px; background:linear-gradient(135deg,#fffbea,#fff); border-radius:14px; border-left:4px solid var(--gold); display:flex; align-items:center; gap:14px; flex-wrap:wrap;">
         <span style="font-size:28px;">🏡</span>
         <div style="flex:1; min-width:180px;">
           <strong style="color:var(--ocean-deep); font-size:14px;" data-lang="en">Thinking about buying in the DR?</strong>
-          <strong style="color:var(--ocean-deep); font-size:14px; display:none;" data-lang="es">¿Pensando en comprar en la RD?</strong>
-          <p style="font-size:13px; color:#4a5568; margin:4px 0 0; line-height:1.6;" data-lang="en">Many visitors fall in love and never quite leave. <a href="https://dominicanrealestatetour.com/" target="_blank" rel="noopener" style="color:var(--ocean-mid); font-weight:700;">Dominican Real Estate Tour</a> helps you explore properties across the island — from vacation condos to investment villas.</p>
-          <p style="font-size:13px; color:#4a5568; margin:4px 0 0; line-height:1.6; display:none;" data-lang="es">Muchos visitantes se enamoran y nunca se van del todo. <a href="https://dominicanrealestatetour.com/" target="_blank" rel="noopener nofollow" style="color:var(--ocean-mid); font-weight:700;">Dominican Real Estate Tour</a> te ayuda a explorar propiedades en toda la isla.</p>
+          <strong lang="es" style="color:var(--ocean-deep); font-size:14px; display:none;" data-lang="es">¿Pensando en comprar en la RD?</strong>
+          <p style="font-size:13px; color:#4a5568; margin:4px 0 0; line-height:1.6;" data-lang="en">Many visitors fall in love and never quite leave. <a href="https://dominicanrealestatetour.com/" target="_blank" rel="noopener" style="color:var(--ocean-mid); font-weight:700;">Dominican Real Estate Tour</a> explains the steps, taxes and checks before you view anything.</p>
+          <p lang="es" style="font-size:13px; color:#4a5568; margin:4px 0 0; line-height:1.6; display:none;" data-lang="es">Muchos visitantes se enamoran y nunca se van del todo. <a href="https://dominicanrealestatetour.com/" target="_blank" rel="noopener nofollow" style="color:var(--ocean-mid); font-weight:700;">Dominican Real Estate Tour</a> te ayuda a explorar propiedades en toda la isla.</p>
         </div>
       </div>
     </div>
@@ -1443,13 +1453,13 @@ header#top .logo-tagline{color:#0077b6!important}
   <div class="culture-inner">
     <div>
       <div class="section-label" style="color: var(--sand-dark);" data-lang="en">Eat, Dance, Live</div>
-      <div class="section-label" style="color: var(--sand-dark);" data-lang="es" style="display:none;">Come, Baila, Vive</div>
+      <div lang="es" class="section-label" style="color: var(--sand-dark);" data-lang="es">Come, Baila, Vive</div>
       <h2 data-lang="en">Dominican Culture Will Get Under Your Skin</h2>
-      <h2 data-lang="es" style="display:none;">La Cultura Dominicana Te Conquistará</h2>
+      <h2 lang="es" data-lang="es" style="display:none;">La Cultura Dominicana Te Conquistará</h2>
       <p data-lang="en">Dominicans are warm in a way that doesn't feel practiced. You'll be offered rum before noon and a dance lesson before sunset. Merengue — declared a UNESCO Intangible Cultural Heritage in 2016 — is the nation's heartbeat. Bachata, born in the barrios of Santo Domingo, has conquered dance floors from Tokyo to Buenos Aires. And the food? La Bandera, the national dish, will make you understand why Dominican grandmothers are the real heroes.</p>
-      <p data-lang="es" style="display:none;">Los dominicanos son cálidos de una manera que no se siente ensayada. Te ofrecerán ron antes del mediodía y una lección de baile antes del atardecer. El merengue — declarado Patrimonio Cultural Inmaterial de la UNESCO en 2016 — es el corazón de la nación. Y la comida: La Bandera, el plato nacional, te hará entender por qué las abuelas dominicanas son las verdaderas heroínas.</p>
+      <p lang="es" data-lang="es" style="display:none;">Los dominicanos son cálidos de una manera que no se siente ensayada. Te ofrecerán ron antes del mediodía y una lección de baile antes del atardecer. El merengue — declarado Patrimonio Cultural Inmaterial de la UNESCO en 2016 — es el corazón de la nación. Y la comida: La Bandera, el plato nacional, te hará entender por qué las abuelas dominicanas son las verdaderas heroínas.</p>
       <p data-lang="en">Beyond resorts, the real Dominican Republic lives in the colmados (corner stores doubling as social clubs), the loud games of dominoes on plastic chairs, and the street vendors selling fresh coconut water right from the shell. These moments don't appear on brochures — they're the reason people come back.</p>
-      <p data-lang="es" style="display:none;">Más allá de los resorts, la verdadera República Dominicana vive en los colmados, los ruidosos juegos de dominó y los vendedores callejeros de agua de coco fresca. Estos momentos no aparecen en los folletos — son la razón por la que la gente regresa.</p>
+      <p lang="es" data-lang="es" style="display:none;">Más allá de los resorts, la verdadera República Dominicana vive en los colmados, los ruidosos juegos de dominó y los vendedores callejeros de agua de coco fresca. Estos momentos no aparecen en los folletos — son la razón por la que la gente regresa.</p>
     </div>
     <div>
       <div class="food-list">
@@ -1468,54 +1478,54 @@ header#top .logo-tagline{color:#0077b6!important}
 <!-- ===== USEFUL INFO ===== -->
 <section>
   <div class="section-label" data-lang="en">Essential Travel Info</div>
-  <div class="section-label" data-lang="es" style="display:none;">Información Esencial de Viaje</div>
+  <div lang="es" class="section-label" data-lang="es" style="display:none;">Información Esencial de Viaje</div>
   <h2 class="section-title" data-lang="en">Everything You Need to Know Before You Go</h2>
-  <h2 class="section-title" data-lang="es" style="display:none;">Todo lo que Necesitas Saber Antes de Viajar</h2>
-  <p class="section-intro" data-lang="en">The Dominican Republic is one of the easiest Caribbean islands to visit — here are the need-to-know facts.</p>
-  <p class="section-intro" data-lang="es" style="display:none;">La República Dominicana es una de las islas caribeñas más fáciles de visitar — aquí están los datos esenciales.</p>
+  <h2 lang="es" class="section-title" data-lang="es" style="display:none;">Todo lo que Necesitas Saber Antes de Viajar</h2>
+  <p class="section-intro" data-lang="en">The Dominican Republic is one of the easier Caribbean countries to visit — here are the need-to-know facts.</p>
+  <p lang="es" class="section-intro" data-lang="es" style="display:none;">La República Dominicana es uno de los países del Caribe más fáciles de visitar — aquí están los datos esenciales.</p>
 
   <div class="info-grid">
     <div class="info-card">
       <div class="icon">✈️</div>
       <h3 data-lang="en">Getting There</h3>
-      <h3 data-lang="es" style="display:none;">Cómo Llegar</h3>
-      <p data-lang="en">Punta Cana International (PUJ) is the main hub with direct flights from 100+ cities. Santo Domingo's Las Américas (SDQ), Puerto Plata (POP), and Samaná El Catey (AZS) airports serve other regions. Most travelers from the US east coast are wheels-down in under 4 hours.</p>
-      <p data-lang="es" style="display:none;">El Aeropuerto Internacional de Punta Cana (PUJ) es el principal, con vuelos directos desde más de 100 ciudades. Los aeropuertos de Santo Domingo (SDQ), Puerto Plata (POP) y Samaná (AZS) sirven otras regiones.</p>
+      <h3 lang="es" data-lang="es" style="display:none;">Cómo Llegar</h3>
+      <p data-lang="en">Punta Cana (PUJ) is the main gateway. Santo Domingo (SDQ), Puerto Plata (POP), Santiago (STI) and Samaná El Catey (AZS) serve the other regions. Choose the airport closest to your base: crossing the country by road can take most of a day.</p>
+      <p lang="es" data-lang="es" style="display:none;">Punta Cana (PUJ) es la entrada principal. Santo Domingo (SDQ), Puerto Plata (POP), Santiago (STI) y Samaná El Catey (AZS) sirven a las otras regiones. Escoge el aeropuerto más cercano a tu base: cruzar el país por carretera puede tomar casi un día.</p>
     </div>
     <div class="info-card">
       <div class="icon">🌤️</div>
       <h3 data-lang="en">Best Time to Visit</h3>
-      <h3 data-lang="es" style="display:none;">Mejor Época para Visitar</h3>
-      <p data-lang="en">Peak season is December–April: dry, sunny, and perfectly warm. The shoulder months of May–June offer fewer crowds and better hotel rates. Avoid September–October during peak hurricane season. Even in the wet season, the DR typically sees morning sun with afternoon showers — never days-long downpours.</p>
-      <p data-lang="es" style="display:none;">La temporada alta es diciembre–abril: seca, soleada y perfectamente cálida. Los meses de mayo–junio ofrecen menos turistas y mejores precios. Evita septiembre–octubre durante la temporada máxima de huracanes.</p>
+      <h3 lang="es" data-lang="es" style="display:none;">Mejor Época para Visitar</h3>
+      <p data-lang="en">December to April is the most popular stretch. May and early June are quieter. Hurricane season runs June 1 to November 30, with the highest risk from August to October. See the <a href="/best-time-to-visit-dominican-republic/">month-by-month planner</a>.</p>
+      <p lang="es" data-lang="es" style="display:none;">De diciembre a abril es la época más buscada. Mayo y principios de junio son más tranquilos. La temporada ciclónica va del 1 de junio al 30 de noviembre, con más riesgo de agosto a octubre.</p>
     </div>
     <div class="info-card">
       <div class="icon">💰</div>
       <h3 data-lang="en">Budget Guide</h3>
-      <h3 data-lang="es" style="display:none;">Guía de Presupuesto</h3>
-      <p data-lang="en">The DR suits every budget. All-inclusive resorts run $150–$800+/night depending on luxury tier. Budget travelers staying in guesthouses can manage $40–80/day including meals. Mid-range hotels, local restaurants, and private tours put you in the $100–200/day range — exceptional value for a Caribbean destination.</p>
-      <p data-lang="es" style="display:none;">La RD se adapta a todos los presupuestos. Los resorts todo incluido van de $150–$800+/noche. Los viajeros económicos en guesthouses pueden manejarse con $40–80/día. El rango medio de $100–200/día ofrece un valor excepcional para el Caribe.</p>
+      <h3 lang="es" data-lang="es" style="display:none;">Guía de Presupuesto</h3>
+      <p data-lang="en">Prices swing with season and region, so we do not print averages. Compare three real totals for your dates: flight plus all-inclusive, flight plus small hotel and meals, and flight plus apartment. Add transfers, which are often the forgotten cost.</p>
+      <p lang="es" data-lang="es" style="display:none;">Los precios cambian según la temporada y la zona, por eso no publicamos promedios. Compara tres totales reales para tus fechas: vuelo con todo incluido, vuelo con hotel pequeño y comidas, y vuelo con apartamento. Suma los traslados, que casi siempre se olvidan.</p>
     </div>
     <div class="info-card">
       <div class="icon">🚗</div>
       <h3 data-lang="en">Getting Around</h3>
-      <h3 data-lang="es" style="display:none;">Movilizarse</h3>
-      <p data-lang="en">Car rentals give maximum freedom ($35–70/day). Guaguas (public minibuses) are cheap and an experience in themselves. Motoconcho (motorcycle taxis) handle short urban hops. Pre-arranged airport transfers are strongly recommended. Within resorts, golf carts and shuttles handle most needs.</p>
-      <p data-lang="es" style="display:none;">Los autos de alquiler dan máxima libertad ($35–70/día). Las guaguas (minibuses públicos) son económicas y toda una experiencia. Los motoconchos sirven para distancias cortas. Los traslados aeroportuarios preorganizados son muy recomendables.</p>
+      <h3 lang="es" data-lang="es" style="display:none;">Movilizarse</h3>
+      <p data-lang="en">A rental car gives the most freedom, but avoid driving at night. Caribe Tours and Metro coaches link the larger cities. Guaguas (shared minibuses) cover short hops, and motoconchos are motorbike taxis. Agree any fare first.</p>
+      <p lang="es" data-lang="es" style="display:none;">El carro alquilado da más libertad, pero evita manejar de noche. Los autobuses de Caribe Tours y Metro conectan las ciudades grandes. Las guaguas cubren tramos cortos. Acuerda siempre la tarifa antes de subir.</p>
     </div>
     <div class="info-card">
       <div class="icon">📱</div>
       <h3 data-lang="en">Connectivity</h3>
-      <h3 data-lang="es" style="display:none;">Conectividad</h3>
-      <p data-lang="en">Most resorts offer complimentary Wi-Fi. In cities and tourist zones, 4G LTE is reliable. For remote areas like the Samaná Peninsula's outer reaches or Jarabacoa's mountain trails, connectivity can be spotty. Local SIM cards from Claro or Altice run about $5–15 for a week of solid data.</p>
-      <p data-lang="es" style="display:none;">La mayoría de los resorts ofrecen Wi-Fi gratuito. En ciudades y zonas turísticas, el 4G LTE es confiable. Para zonas remotas, la cobertura puede ser irregular. Las SIM locales de Claro o Altice cuestan $5–15 por una semana de datos.</p>
+      <h3 lang="es" data-lang="es" style="display:none;">Conectividad</h3>
+      <p data-lang="en">Hotels and cafés in tourist areas have Wi-Fi. Mobile coverage is good in cities and thinner in the mountains and the far end of Samaná. Claro and Altice sell visitor SIM cards; check that your phone is unlocked before you travel.</p>
+      <p lang="es" data-lang="es" style="display:none;">Los hoteles y cafés de las zonas turísticas tienen Wi-Fi. La cobertura es buena en las ciudades y más floja en la montaña y al final de Samaná. Claro y Altice venden SIM para visitantes; confirma que tu teléfono esté desbloqueado.</p>
     </div>
     <div class="info-card">
       <div class="icon">🌊</div>
       <h3 data-lang="en">Water &amp; Health</h3>
-      <h3 data-lang="es" style="display:none;">Agua y Salud</h3>
-      <p data-lang="en">Drink only bottled water — it's cheap, widely available, and every hotel and resort provides it. Pack sunscreen SPF 50+ (the Caribbean sun is intense), reef-safe formulas in eco-zones. Standard travel vaccinations are recommended. No malaria risk in major tourist destinations. Mosquito repellent is wise, especially at dawn and dusk.</p>
-      <p data-lang="es" style="display:none;">Beba solo agua embotellada — es económica y está disponible en todas partes. Lleva protector solar SPF 50+ (el sol caribeño es intenso). Las vacunas de viaje estándar son recomendables. No hay riesgo de malaria en los principales destinos turísticos.</p>
+      <h3 lang="es" data-lang="es" style="display:none;">Agua y Salud</h3>
+      <p data-lang="en">Drink bottled or purified water. Pack strong sun protection and mosquito repellent. Ask a travel clinic about vaccines and mosquito-borne illness for your route, and check your government's current health advice.</p>
+      <p lang="es" data-lang="es" style="display:none;">Toma agua embotellada o purificada. Lleva protector solar y repelente. Pregunta en una clínica del viajero por vacunas y enfermedades transmitidas por mosquitos, y revisa las recomendaciones de salud vigentes.</p>
     </div>
   </div>
 </section>
@@ -1524,43 +1534,23 @@ header#top .logo-tagline{color:#0077b6!important}
 <section style="background:linear-gradient(180deg, #e0f7fa 0%, white 100%); max-width:100%; padding:60px 24px;">
   <div style="max-width:1100px; margin:0 auto;">
     <div class="section-label" data-lang="en">Related Resources</div>
-    <div class="section-label" data-lang="es" style="display:none;">Recursos Relacionados</div>
+    <div lang="es" class="section-label" data-lang="es" style="display:none;">Recursos Relacionados</div>
     <h2 class="section-title" data-lang="en">Planning More Than a Beach Trip?</h2>
-    <h2 class="section-title" data-lang="es" style="display:none;">¿Planificando Algo Más que una Escapada a la Playa?</h2>
-    <p class="section-intro" data-lang="en">Our partner sites can help you find accessible solutions for travel companions who need a little extra support — because everyone deserves paradise.</p>
-    <p class="section-intro" data-lang="es" style="display:none;">Nuestros sitios socios pueden ayudarte a encontrar soluciones accesibles para acompañantes de viaje que necesitan un poco más de apoyo — porque todos merecen el paraíso.</p>
+    <h2 lang="es" class="section-title" data-lang="es" style="display:none;">¿Planificando Algo Más que una Escapada a la Playa?</h2>
+    <p class="section-intro" data-lang="en">If a visit turns into a house hunt, start with the costs and the checks, not the listings.</p>
+    <p lang="es" class="section-intro" data-lang="es" style="display:none;">Si el viaje termina en búsqueda de casa, empieza por los costos y las verificaciones.</p>
     <div class="sister-grid">
       <!-- Featured Partner -->
       <a href="https://dominicanrealestatetour.com/" target="_blank" rel="noopener nofollow" class="sister-card" style="border-color: var(--gold); background: linear-gradient(135deg, #fffbea 0%, #fff 100%); grid-column: 1 / -1; display:flex; align-items:center; gap:24px; text-align:left; flex-wrap:wrap;">
         <div style="font-size:52px; flex-shrink:0;">🏡</div>
         <div style="flex:1; min-width:200px;">
-          <div style="font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--palm); font-weight:800; margin-bottom:4px;">Featured Partner</div>
+          <div style="font-size:11px; letter-spacing:3px; text-transform:uppercase; color:var(--palm); font-weight:800; margin-bottom:4px;">Related guide</div>
           <h3 style="font-size:20px; color:var(--ocean-deep); margin-bottom:6px;">DominicanRealEstateTour.com</h3>
-          <p style="font-size:14px; color:#4a5568; line-height:1.65; margin:0;">Fell in love with the DR and thinking about making it more than a vacation? Dominican Real Estate Tour connects buyers with vetted properties across Punta Cana, Las Terrenas, Samaná, and beyond — from beachfront condos to income-producing villas. The same island, explored with a different lens.</p>
+          <p style="font-size:14px; color:#4a5568; line-height:1.65; margin:0;">Thinking about more than a vacation? Dominican Real Estate Tour explains how a viewing trip, closing costs and title checks work. It is general information, also published by Eye To Ad Media.</p>
         </div>
         <div style="flex-shrink:0;">
-          <span style="display:inline-block; background:var(--ocean-mid); color:white; font-size:13px; font-weight:700; padding:10px 22px; border-radius:50px; letter-spacing:0.5px;">Explore Properties →</span>
+          <span style="display:inline-block; background:var(--ocean-mid); color:white; font-size:13px; font-weight:700; padding:10px 22px; border-radius:50px; letter-spacing:0.5px;">Read the Buyer Guide →</span>
         </div>
-      </a>
-      <a href="https://agingsafelybaths.com" target="_blank" rel="noopener nofollow" class="sister-card">
-        <div class="sister-icon">🛁</div>
-        <h3>AgingSafelyBaths.com</h3>
-        <p>Walk-in tub solutions for seniors and those with mobility needs — so bathroom safety never limits your adventures.</p>
-      </a>
-      <a href="https://showers4less.com" target="_blank" rel="noopener nofollow" class="sister-card">
-        <div class="sister-icon">🚿</div>
-        <h3>Showers4Less.com</h3>
-        <p>Accessible shower systems installed in one day. Because coming home from vacation should feel just as good as getting there.</p>
-      </a>
-      <a href="https://seniorwalkintub.com" target="_blank" rel="noopener nofollow" class="sister-card">
-        <div class="sister-icon">♿</div>
-        <h3>SeniorWalkinTub.com</h3>
-        <p>Walk-in tub specialists for seniors. Safe, comfortable, and installed without hassle.</p>
-      </a>
-      <a href="https://handicapbathtubs.com" target="_blank" rel="noopener nofollow" class="sister-card">
-        <div class="sister-icon">🏥</div>
-        <h3>HandicapBathtubs.com</h3>
-        <p>Adaptive bathing solutions for all abilities. Travel more, worry less.</p>
       </a>
     </div>
   </div>
@@ -1569,8 +1559,10 @@ header#top .logo-tagline{color:#0077b6!important}
 <section id="guides">
   <div class="section-label">Trip Guides</div>
   <h2 class="section-title">Plan the Details</h2>
-  <p class="section-intro">Two practical guides to read before you book.</p>
+  <p class="section-intro">Four practical guides to read before you book.</p>
   <div class="resources-grid">
+    <a href="/where-to-stay-in-dominican-republic/" class="resource-link"><span>&#128205;</span> Where to stay: choose your base by trip style</a>
+    <a href="/best-time-to-visit-dominican-republic/" class="resource-link"><span>&#128197;</span> Best time to visit: month-by-month planner</a>
     <a href="/saona-island-bayahibe/" class="resource-link"><span>&#127965;</span> Saona Island &amp; Bayahibe day trip guide</a>
     <a href="/dominican-republic-entry-requirements/" class="resource-link"><span>&#128706;</span> Entry requirements and e-Ticket (Dec 2026)</a>
   </div>
@@ -1579,17 +1571,16 @@ header#top .logo-tagline{color:#0077b6!important}
 <!-- ===== EXTERNAL RESOURCES ===== -->
 <section>
   <div class="section-label" data-lang="en">Trusted External Links</div>
-  <div class="section-label" data-lang="es" style="display:none;">Recursos Externos de Confianza</div>
+  <div lang="es" class="section-label" data-lang="es" style="display:none;">Recursos Externos de Confianza</div>
   <h2 class="section-title" data-lang="en">Official &amp; Expert Resources</h2>
-  <h2 class="section-title" data-lang="es" style="display:none;">Recursos Oficiales y Expertos</h2>
+  <h2 lang="es" class="section-title" data-lang="es" style="display:none;">Recursos Oficiales y Expertos</h2>
   <p class="section-intro" data-lang="en">We link only to sources we'd trust with our own trip planning.</p>
-  <p class="section-intro" data-lang="es" style="display:none;">Solo enlazamos a fuentes en las que confiaríamos para planificar nuestro propio viaje.</p>
+  <p lang="es" class="section-intro" data-lang="es" style="display:none;">Solo enlazamos a fuentes en las que confiaríamos para planificar nuestro propio viaje.</p>
   <div class="resources-grid">
     <a href="https://www.godominicanrepublic.com" target="_blank" rel="noopener" class="resource-link"><span>🏛️</span> Official DR Tourism</a>
     <a href="https://www.lonelyplanet.com/dominican-republic" target="_blank" rel="noopener" class="resource-link"><span>📖</span> Lonely Planet DR Guide</a>
     <a href="https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/DominicanRepublic.html" target="_blank" rel="noopener" class="resource-link"><span>🇺🇸</span> US State Dept. Travel Advisory</a>
     <a href="https://whc.unesco.org/en/list/526" target="_blank" rel="noopener" class="resource-link"><span>🏰</span> UNESCO Colonial Zone</a>
-    <a href="https://dominicanrealestatetour.com/" target="_blank" rel="noopener nofollow" class="resource-link" style="border-left-color: var(--gold);"><span>🏡</span> DR Real Estate Tour</a>
     <a href="https://www.dominicanabroad.com" target="_blank" rel="noopener" class="resource-link"><span>🌴</span> Dominican Abroad Insider Guide</a>
     <a href="https://www.tripadvisor.com/Tourism-g294462-Dominican_Republic-Vacations.html" target="_blank" rel="noopener" class="resource-link"><span>⭐</span> TripAdvisor DR Reviews</a>
     <a href="https://www.weather.com/travel/dominican-republic" target="_blank" rel="noopener" class="resource-link"><span>🌤️</span> DR Weather &amp; Forecast</a>
@@ -1601,187 +1592,139 @@ header#top .logo-tagline{color:#0077b6!important}
 <section style="background: var(--foam); max-width:100%; padding:70px 24px;">
   <div style="max-width:900px; margin:0 auto;">
     <div class="section-label" data-lang="en">Frequently Asked Questions</div>
-    <div class="section-label" data-lang="es" style="display:none;">Preguntas Frecuentes</div>
+    <div lang="es" class="section-label" data-lang="es" style="display:none;">Preguntas Frecuentes</div>
     <h2 class="section-title" data-lang="en">Your Dominican Republic Questions, Answered</h2>
-    <h2 class="section-title" data-lang="es" style="display:none;">Tus Preguntas Sobre la República Dominicana, Respondidas</h2>
+    <h2 lang="es" class="section-title" data-lang="es" style="display:none;">Tus Preguntas Sobre la República Dominicana, Respondidas</h2>
 
     <ul class="faq-list" id="faq-list">
-      <li class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+      <li class="faq-item"><details><summary class="faq-q">
           <span data-lang="en">What is the best time to visit the Dominican Republic?</span>
-          <span data-lang="es" style="display:none;">¿Cuál es la mejor época para visitar la República Dominicana?</span>
+          <span lang="es" data-lang="es" style="display:none;">¿Cuál es la mejor época para visitar la República Dominicana?</span>
           <span class="faq-arrow">▾</span>
-        </div>
-        <div class="faq-a">
-          <span data-lang="en">The sweet spot is December through April — the dry season. Skies are reliably blue, temperatures hover around 75–85°F, and sea conditions are ideal. May and June are excellent shoulder months with fewer tourists and lower prices. The hurricane season runs June–November, with September–October seeing the highest risk. Even during wetter months, most rainstorms are brief afternoon showers, not multi-day events.</span>
-          <span data-lang="es" style="display:none;">El mejor período es de diciembre a abril — la temporada seca. Los cielos son consistentemente azules, las temperaturas rondan los 24–30°C y las condiciones del mar son ideales. Mayo y junio son excelentes meses intermedios con menos turistas y precios más bajos. La temporada de huracanes va de junio a noviembre, con septiembre-octubre como los meses de mayor riesgo.</span>
-        </div>
-      </li>
-      <li class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        </summary><div class="faq-a">
+          <span data-lang="en">December to April is the most popular stretch, with warm days and less rain in most resort areas. May and early June are quieter. Hurricane season runs June 1 to November 30, with most activity from August to October. The best month depends on what you want: see the <a href="/best-time-to-visit-dominican-republic/">month planner</a>.</span>
+          <span lang="es" data-lang="es" style="display:none;">De diciembre a abril es la época más buscada, con días cálidos y menos lluvia en casi todas las zonas de playa. Mayo y principios de junio son más tranquilos. La temporada ciclónica va del 1 de junio al 30 de noviembre, con más actividad de agosto a octubre.</span>
+        </div></details></li>
+      <li class="faq-item"><details><summary class="faq-q">
           <span data-lang="en">What is the most popular vacation spot in the Dominican Republic?</span>
-          <span data-lang="es" style="display:none;">¿Cuál es el destino vacacional más popular de la República Dominicana?</span>
+          <span lang="es" data-lang="es" style="display:none;">¿Cuál es el destino vacacional más popular de la República Dominicana?</span>
           <span class="faq-arrow">▾</span>
-        </div>
-        <div class="faq-a">
-          <span data-lang="en">Punta Cana leads by a wide margin, handling the majority of the country's international arrivals. Its Bávaro Beach, extensive all-inclusive resort options, and direct flights from cities across North America, Europe, and South America make it the easiest and most polished entry point. For those seeking something beyond the resort bubble, Samaná is widely considered the most naturally spectacular destination in the country.</span>
-          <span data-lang="es" style="display:none;">Punta Cana lidera por amplio margen, manejando la mayoría de las llegadas internacionales del país. Su Playa Bávaro, extensas opciones de resorts todo incluido y vuelos directos desde ciudades de toda América del Norte, Europa y América del Sur lo hacen el punto de entrada más fácil. Para quienes buscan algo más allá del resort, Samaná es ampliamente considerada la más espectacular naturalmente.</span>
-        </div>
-      </li>
-      <li class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        </summary><div class="faq-a">
+          <span data-lang="en">Punta Cana. Its airport receives more visitors than any other in the country, and it has the largest choice of all-inclusive resorts. For something wilder, look at Samaná.</span>
+          <span lang="es" data-lang="es" style="display:none;">Punta Cana. Su aeropuerto recibe más visitantes que ningún otro del país y tiene la mayor oferta de resorts todo incluido. Si buscas algo más natural, mira Samaná.</span>
+        </div></details></li>
+      <li class="faq-item"><details><summary class="faq-q">
           <span data-lang="en">Do I need a visa to visit the Dominican Republic?</span>
-          <span data-lang="es" style="display:none;">¿Necesito visa para visitar la República Dominicana?</span>
+          <span lang="es" data-lang="es" style="display:none;">¿Necesito visa para visitar la República Dominicana?</span>
           <span class="faq-arrow">▾</span>
-        </div>
-        <div class="faq-a">
-          <span data-lang="en">US, Canadian, EU, and UK citizens do not need a visa for stays up to 30 days. Complete the free e-Ticket before you check in. As of December 2026 the official tourism site lists no separate tourist card (a US$20 departure tax is included in your airline ticket), and stays beyond 30 days carry an extra fee at departure. <a href="/dominican-republic-entry-requirements/">See the full entry requirements guide</a>.</span>
-          <span data-lang="es" style="display:none;">Los ciudadanos de EE.UU., Canadá, UE y Reino Unido no necesitan visa para estancias de hasta 30 días. Completa el e-Ticket gratuito antes de hacer el check-in; verifica los requisitos vigentes en godominicanrepublic.com.</span>
-        </div>
-      </li>
-      <li class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        </summary><div class="faq-a">
+          <span data-lang="en">Most visitors, including US, Canadian, UK and EU citizens, do not need a tourist visa. If you fly, complete the free e-Ticket before you reach the airline counter. A departure tax is included in your airline ticket. <a href="https://siemprealdia.co/republica-dominicana/impuestos/contribucion-de-salida-del-pais-ley-30-26/" target="_blank" rel="noopener">Law 30-26</a> raised it from US$20 to US$30 on June 18, 2026, although the <a href="https://www.godominicanrepublic.com/travel/entry-requirements" target="_blank" rel="noopener">official tourism page</a> still shows US$20. Stays beyond 30 days carry an extra fee when you leave. <a href="/dominican-republic-entry-requirements/">See the full entry requirements guide</a>.</span>
+          <span lang="es" data-lang="es" style="display:none;">La mayoría de los visitantes, incluidos los de EE.UU., Canadá, Reino Unido y la UE, no necesita visa de turista. Si llegas en avión, completa el e-Ticket gratuito antes de llegar al mostrador de la aerolínea. El impuesto de salida va incluido en el boleto.</span>
+        </div></details></li>
+      <li class="faq-item"><details><summary class="faq-q">
           <span data-lang="en">Is the Dominican Republic safe for tourists?</span>
-          <span data-lang="es" style="display:none;">¿Es la República Dominicana segura para los turistas?</span>
+          <span lang="es" data-lang="es" style="display:none;">¿Es la República Dominicana segura para los turistas?</span>
           <span class="faq-arrow">▾</span>
-        </div>
-        <div class="faq-a">
-          <span data-lang="en">The main tourist zones — Punta Cana, Samaná, Las Terrenas, Puerto Plata's hotel zone, and Santo Domingo's Zona Colonial — are well-patrolled and generally safe for visitors. Exercise the same common sense you would in any international destination: don't display expensive jewelry or electronics, use licensed transportation, stay in reviewed accommodations, and be aware of your surroundings after dark in urban areas. The vast majority of visitors have trouble-free trips.</span>
-          <span data-lang="es" style="display:none;">Las principales zonas turísticas son bien vigiladas y generalmente seguras. Ejercita el mismo sentido común que tendrías en cualquier destino internacional: no exhibas joyas o electrónicos costosos, usa transporte con licencia, y sé consciente de tu entorno por la noche en áreas urbanas. La gran mayoría de los visitantes tienen viajes sin problemas.</span>
-        </div>
-      </li>
-      <li class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        </summary><div class="faq-a">
+          <span data-lang="en">Most visits go without trouble, but the U.S. State Department rates the whole country Level 2, exercise increased caution, because of crime (<a href="https://travel.state.gov/en/international-travel/travel-advisories/dominican-republic.html?lv=true" target="_blank" rel="noopener">advisory</a>). Use known taxis, keep valuables out of sight, and stay on busy, lit streets at night.</span>
+          <span lang="es" data-lang="es" style="display:none;">La mayoría de los viajes transcurre sin problemas, pero el Departamento de Estado de EE.UU. clasifica al país en Nivel 2, mayor precaución, por la delincuencia. Usa taxis conocidos, guarda los objetos de valor y quédate en calles con gente y luz de noche.</span>
+        </div></details></li>
+      <li class="faq-item"><details><summary class="faq-q">
           <span data-lang="en">What currency is used and can I use US dollars?</span>
-          <span data-lang="es" style="display:none;">¿Qué moneda se usa y puedo usar dólares americanos?</span>
+          <span lang="es" data-lang="es" style="display:none;">¿Qué moneda se usa y puedo usar dólares americanos?</span>
           <span class="faq-arrow">▾</span>
-        </div>
-        <div class="faq-a">
+        </summary><div class="faq-a">
           <span data-lang="en">The Dominican Peso (DOP) is the official currency. However, US dollars are widely accepted in tourist areas, resorts, restaurants, and shops throughout the country — you'll often see dual pricing. Exchanging some pesos is worthwhile for local markets and smaller towns. ATMs are available in all major areas. Credit cards are accepted at most established businesses. Avoid street money changers.</span>
-          <span data-lang="es" style="display:none;">El Peso Dominicano (DOP) es la moneda oficial. Sin embargo, los dólares americanos son ampliamente aceptados en zonas turísticas, resorts, restaurantes y tiendas. Cambiar algunos pesos es conveniente para mercados locales y pueblos más pequeños. Los cajeros automáticos están disponibles en todas las áreas principales.</span>
-        </div>
-      </li>
-      <li class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+          <span lang="es" data-lang="es" style="display:none;">El Peso Dominicano (DOP) es la moneda oficial. Sin embargo, los dólares americanos son ampliamente aceptados en zonas turísticas, resorts, restaurantes y tiendas. Cambiar algunos pesos es conveniente para mercados locales y pueblos más pequeños. Los cajeros automáticos están disponibles en todas las áreas principales.</span>
+        </div></details></li>
+      <li class="faq-item"><details><summary class="faq-q">
           <span data-lang="en">When is whale watching season in Samaná?</span>
-          <span data-lang="es" style="display:none;">¿Cuándo es la temporada de avistamiento de ballenas en Samaná?</span>
+          <span lang="es" data-lang="es" style="display:none;">¿Cuándo es la temporada de avistamiento de ballenas en Samaná?</span>
           <span class="faq-arrow">▾</span>
-        </div>
-        <div class="faq-a">
-          <span data-lang="en">Humpback whale season in Samaná Bay runs from mid-January through the end of March (the 2026 season opened January 16; 2027 dates are not confirmed as of December 2026). Thousands of humpbacks migrate from the North Atlantic feeding grounds to the warm bay to breed and give birth. Whale watching tours depart daily from the town of Samaná and from Las Terrenas. It's one of the most extraordinary natural spectacles in the Caribbean — breaching, tail-slapping, and full body lunges happen frequently and close to the boats.</span>
-          <span data-lang="es" style="display:none;">La temporada de ballenas jorobadas en la Bahía de Samaná va de mediados de enero a finales de marzo (la temporada 2026 abrió el 16 de enero). Miles de jorobadas migran desde el Atlántico Norte a la cálida bahía para reproducirse y dar a luz. Los tours de avistamiento salen diariamente desde el pueblo de Samaná y desde Las Terrenas.</span>
-        </div>
-      </li>
-      <li class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        </summary><div class="faq-a">
+          <span data-lang="en">From about mid-January to the end of March. The 2026 season opened on January 16. Dates for 2027 had not been confirmed when we checked in December 2026. Boats leave mainly from the town of Samaná; ask the operator to show its permit.</span>
+          <span lang="es" data-lang="es" style="display:none;">De mediados de enero a finales de marzo, más o menos. La temporada 2026 abrió el 16 de enero y las fechas de 2027 no estaban confirmadas en diciembre de 2026. Los barcos salen sobre todo del pueblo de Samaná; pide ver el permiso del operador.</span>
+        </div></details></li>
+      <li class="faq-item"><details><summary class="faq-q">
           <span data-lang="en">What food should I definitely try in the Dominican Republic?</span>
-          <span data-lang="es" style="display:none;">¿Qué comida definitivamente debo probar en la República Dominicana?</span>
+          <span lang="es" data-lang="es" style="display:none;">¿Qué comida definitivamente debo probar en la República Dominicana?</span>
           <span class="faq-arrow">▾</span>
-        </div>
-        <div class="faq-a">
+        </summary><div class="faq-a">
           <span data-lang="en">Start with La Bandera — the national lunch of white rice, red beans, stewed meat, and tostones. Order Sancocho on a cold mountain morning in Jarabacoa (it's a seven-meat stew and pure comfort). Try Tres Golpes for breakfast: boiled plantains, fried salami, eggs, and a slice of white cheese. Fresh seafood ceviche at a coastal shack beats anything you'll find in a resort restaurant. And mandatory: end every night with a Brugal rum on the rocks, slowly.</span>
-          <span data-lang="es" style="display:none;">Empieza con La Bandera — el almuerzo nacional de arroz blanco, habichuelas rojas, carne guisada y tostones. Pide Sancocho en una fría mañana de montaña en Jarabacoa. Prueba los Tres Golpes para el desayuno. El ceviche de mariscos fresco en un chiringuito costero supera todo lo que encontrarás en un restaurante de resort. Y obligatorio: termina cada noche con un ron Brugal en las rocas, lentamente.</span>
-        </div>
-      </li>
-      <li class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+          <span lang="es" data-lang="es" style="display:none;">Empieza con La Bandera — el almuerzo nacional de arroz blanco, habichuelas rojas, carne guisada y tostones. Pide Sancocho en una fría mañana de montaña en Jarabacoa. Prueba los Tres Golpes para el desayuno. El ceviche de mariscos fresco en un chiringuito costero supera todo lo que encontrarás en un restaurante de resort. Y obligatorio: termina cada noche con un ron Brugal en las rocas, lentamente.</span>
+        </div></details></li>
+      <li class="faq-item"><details><summary class="faq-q">
           <span data-lang="en">How do I get from Punta Cana to Samaná?</span>
-          <span data-lang="es" style="display:none;">¿Cómo llego desde Punta Cana hasta Samaná?</span>
+          <span lang="es" data-lang="es" style="display:none;">¿Cómo llego desde Punta Cana hasta Samaná?</span>
           <span class="faq-arrow">▾</span>
-        </div>
-        <div class="faq-a">
-          <span data-lang="en">The most comfortable option is a private transfer (3–4 hours, $80–120). There's also a catamaran that runs between Punta Cana and Samaná Bay during peak season — spectacular scenery and about 3 hours. Public transportation via guagua is possible but involves multiple transfers and significant time. Domestic flights via Samaná El Catey Airport (AZS) are available and cut travel to under an hour. Renting a car gives the most flexibility and allows stops at beaches and towns along the way.</span>
-          <span data-lang="es" style="display:none;">La opción más cómoda es un traslado privado (3–4 horas, $80–120). También hay un catamarán que opera entre Punta Cana y la Bahía de Samaná durante la temporada alta. Los vuelos domésticos vía el Aeropuerto El Catey (AZS) reducen el viaje a menos de una hora. Alquilar un auto da la mayor flexibilidad.</span>
-        </div>
-      </li>
-      <li class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        </summary><div class="faq-a">
+          <span data-lang="en">There is no quick public route. A private transfer or rental car is the simplest way, and it uses most of a day with stops. Some operators sell small-plane flights to El Catey (AZS), so ask for a current schedule. If you want both places, plan two bases instead of a day trip.</span>
+          <span lang="es" data-lang="es" style="display:none;">No hay una ruta pública rápida. Un traslado privado o un carro alquilado es lo más simple y toma buena parte del día. Algunos operadores venden vuelos en avioneta a El Catey (AZS): pide el horario vigente. Si quieres los dos lugares, planea dos bases.</span>
+        </div></details></li>
+      <li class="faq-item"><details><summary class="faq-q">
           <span data-lang="en">What are the best day trips from Punta Cana?</span>
-          <span data-lang="es" style="display:none;">¿Cuáles son las mejores excursiones de un día desde Punta Cana?</span>
+          <span lang="es" data-lang="es" style="display:none;">¿Cuáles son las mejores excursiones de un día desde Punta Cana?</span>
           <span class="faq-arrow">▾</span>
-        </div>
-        <div class="faq-a">
-          <span data-lang="en">The top day trips from Punta Cana are: (1) Isla Saona — pristine island with natural pools and starfish; (2) Altos de Chavón and La Romana — medieval replica village and cultural museum; (3) Bayahibe — small fishing village with outstanding snorkeling; (4) Indigenous Eyes Ecological Park — jungle trails and freshwater lagoons within Punta Cana itself; and (5) Santo Domingo — the colonial capital is about a 2-hour drive for a full-day historical adventure.</span>
-          <span data-lang="es" style="display:none;">Las mejores excursiones de un día desde Punta Cana son: (1) Isla Saona — isla pristina con piscinas naturales y estrellas de mar; (2) Altos de Chavón y La Romana; (3) Bayahibe — pueblo pesquero con excelente snórkel; (4) Parque Ecológico Ojos Indígenas; y (5) Santo Domingo — la capital colonial a unas 2 horas en coche.</span>
-        </div>
-      </li>
-      <li class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        </summary><div class="faq-a">
+          <span data-lang="en">Saona Island from Bayahibe is the classic (<a href="/saona-island-bayahibe/">how the Saona trip works</a>). Others are Altos de Chavón near La Romana, a beach day in Bayahibe, the Indigenous Eyes reserve in Punta Cana, and Santo Domingo, about two hours each way by road.</span>
+          <span lang="es" data-lang="es" style="display:none;">La Isla Saona desde Bayahibe es la clásica. Otras opciones son Altos de Chavón cerca de La Romana, un día de playa en Bayahibe, la reserva Ojos Indígenas en Punta Cana y Santo Domingo, a unas dos horas por carretera.</span>
+        </div></details></li>
+      <li class="faq-item"><details><summary class="faq-q">
           <span data-lang="en">Can I drink the tap water in the Dominican Republic?</span>
-          <span data-lang="es" style="display:none;">¿Puedo beber el agua del grifo en la República Dominicana?</span>
+          <span lang="es" data-lang="es" style="display:none;">¿Puedo beber el agua del grifo en la República Dominicana?</span>
           <span class="faq-arrow">▾</span>
-        </div>
-        <div class="faq-a">
-          <span data-lang="en">No — stick to bottled water for drinking and brushing your teeth. Every hotel, resort, and restaurant provides bottled water, and large 5-gallon jugs are widely available for less than a dollar. Ice at established resorts and restaurants is made from purified water and is generally fine. In remote or rural areas, be extra cautious about where ice comes from.</span>
-          <span data-lang="es" style="display:none;">No — mantente en agua embotellada para beber y cepillarte los dientes. Cada hotel, resort y restaurante proporciona agua embotellada, y los grandes garrafones de 5 galones están ampliamente disponibles por menos de un dólar. El hielo en resorts y restaurantes establecidos generalmente está bien, ya que se hace con agua purificada.</span>
-        </div>
-      </li>
-      <li class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        </summary><div class="faq-a">
+          <span data-lang="en">No. Drink bottled or purified water, and use it to brush your teeth. Established hotels and restaurants normally use purified ice. Ask if you are unsure, especially in rural areas.</span>
+          <span lang="es" data-lang="es" style="display:none;">No. Toma agua embotellada o purificada y úsala también para cepillarte los dientes. Los hoteles y restaurantes establecidos normalmente usan hielo purificado. Si tienes dudas, pregunta.</span>
+        </div></details></li>
+      <li class="faq-item"><details><summary class="faq-q">
           <span data-lang="en">What are the best beaches in the Dominican Republic?</span>
-          <span data-lang="es" style="display:none;">¿Cuáles son las mejores playas de la República Dominicana?</span>
+          <span lang="es" data-lang="es" style="display:none;">¿Cuáles son las mejores playas de la República Dominicana?</span>
           <span class="faq-arrow">▾</span>
-        </div>
-        <div class="faq-a">
-          <span data-lang="en">The top beaches span the whole island: Playa Bávaro (Punta Cana) for classic Caribbean perfection; Playa Rincón (Samaná) for dramatic natural beauty with zero development; Playa Bonita (Las Terrenas) for laid-back cosmopolitan charm; Playa Dorada (Puerto Plata) for north coast Atlantic character; Playa Alicia (Sosúa) for calm protected snorkeling; and Playa Frontón (Samaná) for the adventurous — accessible only by boat, with cliffs plunging into crystalline water.</span>
-          <span data-lang="es" style="display:none;">Las mejores playas abarcan toda la isla: Playa Bávaro (Punta Cana) para la perfección caribeña clásica; Playa Rincón (Samaná) para una belleza natural dramática sin desarrollo; Playa Bonita (Las Terrenas) para un encanto cosmopolita tranquilo; Playa Dorada (Puerto Plata); Playa Alicia (Sosúa) para snórkel en aguas protegidas; y Playa Frontón (Samaná) para los aventureros.</span>
-        </div>
-      </li>
-      <li class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        </summary><div class="faq-a">
+          <span data-lang="en">It depends on the day you want. Playa Bávaro for resort ease, Playa Rincón for a long wild beach in Samaná, Playa Bonita for a quiet stretch near Las Terrenas, Sosúa for calm snorkeling, and Kite Beach in Cabarete for wind.</span>
+          <span lang="es" data-lang="es" style="display:none;">Depende del día que quieras. Bávaro para comodidad de resort, Playa Rincón para una playa larga y natural en Samaná, Playa Bonita para tranquilidad cerca de Las Terrenas, Sosúa para snorkel en calma y Kite Beach en Cabarete para el viento.</span>
+        </div></details></li>
+      <li class="faq-item"><details><summary class="faq-q">
           <span data-lang="en">Is the Dominican Republic good for families with kids?</span>
-          <span data-lang="es" style="display:none;">¿Es la República Dominicana buena para familias con niños?</span>
+          <span lang="es" data-lang="es" style="display:none;">¿Es la República Dominicana buena para familias con niños?</span>
           <span class="faq-arrow">▾</span>
-        </div>
-        <div class="faq-a">
-          <span data-lang="en">Excellent. Punta Cana's all-inclusive resorts have extensive kids' clubs, supervised pools, and family entertainment. The shallow, calm waters of Bávaro Beach are ideal for younger children. Manati Park in Bávaro offers animal encounters, dolphin shows, and indigenous culture demonstrations. For older kids, zip-lining in Jarabacoa, snorkeling in Bayahibe, and ATV tours throughout the country are all highly rated family activities.</span>
-          <span data-lang="es" style="display:none;">Excelente. Los resorts todo incluido de Punta Cana tienen extensos clubes infantiles, piscinas supervisadas y entretenimiento familiar. Las aguas poco profundas y tranquilas de Bávaro son ideales para niños pequeños. El Parque Manati ofrece encuentros con animales y demostraciones culturales indígenas. Para niños mayores, la tirolesa en Jarabacoa y el snórkel en Bayahibe son actividades muy valoradas.</span>
-        </div>
-      </li>
-      <li class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        </summary><div class="faq-a">
+          <span data-lang="en">Yes. Resorts in Punta Cana and Bayahibe have pools and children's programs, and Bayahibe's water is often calm. For older kids, look at snorkeling in Sosúa, rafting in Jarabacoa and the 27 waterfalls near Puerto Plata, where the usual minimum age is 8.</span>
+          <span lang="es" data-lang="es" style="display:none;">Sí. Los resorts de Punta Cana y Bayahibe tienen piscinas y programas para niños, y en Bayahibe el mar suele estar tranquilo. Para los más grandes están el snorkel en Sosúa, el rafting en Jarabacoa y los 27 Charcos cerca de Puerto Plata, donde la edad mínima suele ser 8 años.</span>
+        </div></details></li>
+      <li class="faq-item"><details><summary class="faq-q">
           <span data-lang="en">Do I need to fill out the e-Ticket before I travel?</span>
-          <span data-lang="es" style="display:none;">¿Debo completar el e-Ticket antes de viajar?</span>
+          <span lang="es" data-lang="es" style="display:none;">¿Debo completar el e-Ticket antes de viajar?</span>
           <span class="faq-arrow">▾</span>
-        </div>
-        <div class="faq-a">
-          <span data-lang="en">Yes. The Dominican Republic requires every traveler to complete the free electronic e-Ticket (a combined customs and migration form) for both arrival and departure. Complete it at eticket.migracion.gob.do before you reach the airline counter (the 72-hour advance rule no longer applies, per the official site as of December 2026) and keep the confirmation on your phone. The official page lists no separate tourist card; a US$20 departure tax is included in the airline ticket.</span>
-          <span data-lang="es" style="display:none;">Sí. La República Dominicana exige que todo viajero complete el e-Ticket electrónico gratuito (formulario combinado de aduanas y migración) para la llegada y la salida. Complétalo en eticket.migracion.gob.do antes de llegar al mostrador de la aerolínea y guarda la confirmación en tu teléfono. Verifica los requisitos vigentes en godominicanrepublic.com.</span>
-        </div>
-      </li>
-      <li class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+        </summary><div class="faq-a">
+          <span data-lang="en">Yes, if you arrive or leave on a commercial flight. Complete the free form at <a href="https://eticket.migracion.gob.do/" target="_blank" rel="noopener">eticket.migracion.gob.do</a> before you reach the airline counter, and keep the confirmation. Cruise, ferry and private-flight passengers are not required to use it, according to the <a href="https://www.godominicanrepublic.com/travel/entry-requirements" target="_blank" rel="noopener">official tourism page</a>.</span>
+          <span lang="es" data-lang="es" style="display:none;">Sí, si llegas o sales en un vuelo comercial. Completa el formulario gratuito en eticket.migracion.gob.do antes de llegar al mostrador de la aerolínea y guarda la confirmación. Los pasajeros de crucero, ferry y vuelos privados no tienen que usarlo, según la página oficial de turismo.</span>
+        </div></details></li>
+      <li class="faq-item"><details><summary class="faq-q">
           <span data-lang="en">How much should I tip in the Dominican Republic?</span>
-          <span data-lang="es" style="display:none;">¿Cuánta propina se deja en la República Dominicana?</span>
+          <span lang="es" data-lang="es" style="display:none;">¿Cuánta propina se deja en la República Dominicana?</span>
           <span class="faq-arrow">▾</span>
-        </div>
-        <div class="faq-a">
+        </summary><div class="faq-a">
           <span data-lang="en">Restaurant bills normally include an 18% ITBIS tax and a 10% legal service charge that is shared among staff. Many visitors add another 5–10% in cash for good service. At all-inclusive resorts, small cash tips for housekeeping, bartenders and servers are common and appreciated. Tour guides and drivers are usually tipped in cash at the end of the trip.</span>
-          <span data-lang="es" style="display:none;">Las cuentas de restaurantes normalmente incluyen 18% de ITBIS y un 10% de servicio de ley que se reparte entre el personal. Muchos visitantes agregan otro 5–10% en efectivo por un buen servicio. En los resorts todo incluido son comunes y apreciadas las propinas pequeñas en efectivo para limpieza, bartenders y meseros. A los guías y choferes se les suele dar propina en efectivo al final del recorrido.</span>
-        </div>
-      </li>
-      <li class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+          <span lang="es" data-lang="es" style="display:none;">Las cuentas de restaurantes normalmente incluyen 18% de ITBIS y un 10% de servicio de ley que se reparte entre el personal. Muchos visitantes agregan otro 5–10% en efectivo por un buen servicio. En los resorts todo incluido son comunes y apreciadas las propinas pequeñas en efectivo para limpieza, bartenders y meseros. A los guías y choferes se les suele dar propina en efectivo al final del recorrido.</span>
+        </div></details></li>
+      <li class="faq-item"><details><summary class="faq-q">
           <span data-lang="en">What plugs and voltage does the Dominican Republic use?</span>
-          <span data-lang="es" style="display:none;">¿Qué enchufes y voltaje se usan en la República Dominicana?</span>
+          <span lang="es" data-lang="es" style="display:none;">¿Qué enchufes y voltaje se usan en la República Dominicana?</span>
           <span class="faq-arrow">▾</span>
-        </div>
-        <div class="faq-a">
+        </summary><div class="faq-a">
           <span data-lang="en">The Dominican Republic uses 110–120 volts at 60 Hz with Type A and Type B plugs, the same as the United States and Canada. Visitors from North America usually do not need an adapter. Travelers from Europe and most other regions will need a plug adapter and should check that their devices accept 110 volts.</span>
-          <span data-lang="es" style="display:none;">La República Dominicana usa 110–120 voltios a 60 Hz con enchufes tipo A y tipo B, igual que Estados Unidos y Canadá. Los visitantes de Norteamérica normalmente no necesitan adaptador. Quienes viajan desde Europa y la mayoría de otras regiones necesitarán un adaptador y deben verificar que sus equipos acepten 110 voltios.</span>
-        </div>
-      </li>
-      <li class="faq-item">
-        <div class="faq-q" onclick="toggleFaq(this)">
+          <span lang="es" data-lang="es" style="display:none;">La República Dominicana usa 110–120 voltios a 60 Hz con enchufes tipo A y tipo B, igual que Estados Unidos y Canadá. Los visitantes de Norteamérica normalmente no necesitan adaptador. Quienes viajan desde Europa y la mayoría de otras regiones necesitarán un adaptador y deben verificar que sus equipos acepten 110 voltios.</span>
+        </div></details></li>
+      <li class="faq-item"><details><summary class="faq-q">
           <span data-lang="en">How do I get around between destinations in the Dominican Republic?</span>
-          <span data-lang="es" style="display:none;">¿Cómo me muevo entre destinos en la República Dominicana?</span>
+          <span lang="es" data-lang="es" style="display:none;">¿Cómo me muevo entre destinos en la República Dominicana?</span>
           <span class="faq-arrow">▾</span>
-        </div>
-        <div class="faq-a">
+        </summary><div class="faq-a">
           <span data-lang="en">Long-distance air-conditioned coach companies such as Caribe Tours and Metro Tours connect Santo Domingo with Puerto Plata, Santiago, Samaná and other cities at modest fares. Private transfers and taxis are the simplest option from airports and resorts; agree on the fare before you ride. Renting a car gives the most freedom, but driving can be fast and unpredictable, so many first-time visitors prefer buses or drivers.</span>
-          <span data-lang="es" style="display:none;">Empresas de autobuses con aire acondicionado como Caribe Tours y Metro Tours conectan Santo Domingo con Puerto Plata, Santiago, Samaná y otras ciudades a precios moderados. Los traslados privados y taxis son la opción más sencilla desde aeropuertos y resorts; acuerda la tarifa antes de subir. Alquilar un carro da más libertad, pero el tránsito puede ser rápido e impredecible, por lo que muchos visitantes primerizos prefieren autobuses o choferes.</span>
-        </div>
-      </li>
+          <span lang="es" data-lang="es" style="display:none;">Empresas de autobuses con aire acondicionado como Caribe Tours y Metro Tours conectan Santo Domingo con Puerto Plata, Santiago, Samaná y otras ciudades a precios moderados. Los traslados privados y taxis son la opción más sencilla desde aeropuertos y resorts; acuerda la tarifa antes de subir. Alquilar un carro da más libertad, pero el tránsito puede ser rápido e impredecible, por lo que muchos visitantes primerizos prefieren autobuses o choferes.</span>
+        </div></details></li>
     </ul>
   </div>
 </section>
@@ -1790,11 +1733,11 @@ header#top .logo-tagline{color:#0077b6!important}
 <div class="advertiser-section" id="advertise">
   <div style="max-width: 800px; margin: 0 auto; position:relative; z-index:2;">
     <p style="color: var(--gold); font-size:12px; letter-spacing:4px; text-transform:uppercase; font-weight:700; margin-bottom:8px;" data-lang="en">For Businesses</p>
-    <p style="color: var(--gold); font-size:12px; letter-spacing:4px; text-transform:uppercase; font-weight:700; margin-bottom:8px; display:none;" data-lang="es">Para Empresas</p>
+    <p lang="es" style="color: var(--gold); font-size:12px; letter-spacing:4px; text-transform:uppercase; font-weight:700; margin-bottom:8px; display:none;" data-lang="es">Para Empresas</p>
     <h2 data-lang="en">Reach Travelers Who Are Ready to Book</h2>
-    <h2 data-lang="es" style="display:none;">Llega a Viajeros que Están Listos para Reservar</h2>
-    <p data-lang="en">Our audience is actively researching Dominican Republic vacations right now. Tour operators, resorts, restaurants, activity providers, and travel services — get featured where decisions are made. Want to be found on Google and in AI answers on your own? <a href="https://seodominicanrepublic.com/" rel="noopener" style="color:var(--gold);font-weight:700">SEO Dominican Republic</a> works with DR travel businesses.</p>
-    <p data-lang="es" style="display:none;">Nuestra audiencia está investigando activamente vacaciones en la República Dominicana ahora mismo. Operadores turísticos, resorts, restaurantes, proveedores de actividades — destácate donde se toman las decisiones. ¿Quieres aparecer en Google y en las respuestas de IA por tu cuenta? <a href="https://seodominicanrepublic.com/" rel="nofollow noopener" style="color:var(--gold);font-weight:700">SEO Dominican Republic</a> trabaja con negocios turísticos en RD.</p>
+    <h2 lang="es" data-lang="es" style="display:none;">Llega a Viajeros que Están Listos para Reservar</h2>
+    <p data-lang="en">People read this guide while planning a Dominican Republic trip. Tour operators, resorts, restaurants, activity providers, and travel services — get featured where decisions are made. Want to be found on Google and in AI answers on your own? <a href="https://seodominicanrepublic.com/" rel="noopener" style="color:var(--gold);font-weight:700">SEO Dominican Republic</a> works with DR travel businesses.</p>
+    <p lang="es" data-lang="es" style="display:none;">Nuestra audiencia está investigando activamente vacaciones en la República Dominicana ahora mismo. Operadores turísticos, resorts, restaurantes, proveedores de actividades — destácate donde se toman las decisiones. ¿Quieres aparecer en Google y en las respuestas de IA por tu cuenta? <a href="https://seodominicanrepublic.com/" rel="nofollow noopener" style="color:var(--gold);font-weight:700">SEO Dominican Republic</a> trabaja con negocios turísticos en RD.</p>
 
     <form class="adv-form" id="adv-form" method="POST" data-a="aW5mbw==" data-b="ZXlldG9hZC5jb20=">
       <!-- Honeypot field - hidden from real users -->
@@ -1822,12 +1765,12 @@ header#top .logo-tagline{color:#0077b6!important}
       </div>
       <textarea id="adv-message" name="message" placeholder="Tell us about your business and advertising goals..." maxlength="600"></textarea>
       <button type="submit" class="adv-submit" data-lang="en">🚀 Get Featured on This Site</button>
-      <button type="submit" class="adv-submit" data-lang="es" style="display:none;">🚀 Aparecer en Este Sitio</button>
+      <button lang="es" type="submit" class="adv-submit" data-lang="es" style="display:none;">🚀 Aparecer en Este Sitio</button>
     </form>
     <div class="form-success" id="form-success">
       <div style="font-size:48px; margin-bottom:12px;">🌴</div>
-      <span data-lang="en">Thank you! We'll be in touch within 24 hours.</span>
-      <span data-lang="es" style="display:none;">¡Gracias! Nos pondremos en contacto en 24 horas.</span>
+      <span data-lang="en">Thank you! We'll be in touch soon.</span>
+      <span lang="es" data-lang="es" style="display:none;">¡Gracias! Te contactaremos pronto.</span>
     </div>
   </div>
 </div>
@@ -1835,32 +1778,31 @@ header#top .logo-tagline{color:#0077b6!important}
 <!-- ===== FINAL CTA ===== -->
 <div class="final-cta">
   <h2 data-lang="en">Stop Dreaming. Start Packing.</h2>
-  <h2 data-lang="es" style="display:none;">Deja de Soñar. Empieza a Empacar.</h2>
+  <h2 lang="es" data-lang="es" style="display:none;">Deja de Soñar. Empieza a Empacar.</h2>
   <p data-lang="en">The Dominican Republic has been waiting. White sand, warm water, cold rum, and some of the warmest people you'll ever meet. Your perfect Caribbean vacation is one decision away.</p>
-  <p data-lang="es" style="display:none;">La República Dominicana ha estado esperando. Arena blanca, agua cálida, ron frío y algunas de las personas más cálidas que jamás conocerás. Tu perfecta vacación caribeña está a una decisión de distancia.</p>
+  <p lang="es" data-lang="es" style="display:none;">La República Dominicana ha estado esperando. Arena blanca, agua cálida, ron frío y algunas de las personas más cálidas que jamás conocerás. Tu perfecta vacación caribeña está a una decisión de distancia.</p>
   <div>
     <a href="#destinations" class="btn-primary" style="margin:8px;" data-lang="en">🗺️ Explore All Destinations</a>
-    <a href="#destinations" class="btn-primary" style="margin:8px; display:none;" data-lang="es">🗺️ Explorar Todos los Destinos</a>
+    <a lang="es" href="#destinations" class="btn-primary" style="margin:8px; display:none;" data-lang="es">🗺️ Explorar Todos los Destinos</a>
     <a href="#planner" class="btn-secondary" style="margin:8px; border-color:rgba(255,255,255,0.6);" data-lang="en">🌊 Plan My Perfect Trip</a>
-    <a href="#planner" class="btn-secondary" style="margin:8px; border-color:rgba(255,255,255,0.6); display:none;" data-lang="es">🌊 Planificar Mi Viaje Perfecto</a>
+    <a lang="es" href="#planner" class="btn-secondary" style="margin:8px; border-color:rgba(255,255,255,0.6); display:none;" data-lang="es">🌊 Planificar Mi Viaje Perfecto</a>
   </div>
 </div>
 
 <!-- ===== FOOTER ===== -->
 <footer>
   <h3>DominicanRepublicVacationSpots.com</h3>
-  <p data-lang="en">Your independent guide to the best vacation spots in the Dominican Republic. We are not affiliated with any resort, tour operator, or government tourism body. Our rankings are editorial and based on research, traveler reviews, and firsthand knowledge of the destinations covered.</p>
-  <p data-lang="es" style="display:none;">Tu guía independiente de los mejores destinos vacacionales de la República Dominicana. No estamos afiliados a ningún resort, operador turístico u organismo oficial de turismo. Nuestras clasificaciones son editoriales.</p>
+  <p data-lang="en">Your independent guide to the best vacation spots in the Dominican Republic. We are not affiliated with any resort, tour operator, or government tourism body. Our picks and their order are editorial, based on published sources, which we link where facts change.</p>
+  <p lang="es" data-lang="es" style="display:none;">Tu guía independiente de los mejores destinos vacacionales de la República Dominicana. No estamos afiliados a ningún resort, operador turístico u organismo oficial de turismo. Nuestra selección y su orden son editoriales.</p>
   <div class="footer-links">
     <a href="#top">Home</a>
     <a href="#destinations">Destinations</a>
     <a href="#planner">Trip Planner</a>
+    <a href="/where-to-stay-in-dominican-republic/">Where to Stay</a>
+    <a href="/best-time-to-visit-dominican-republic/">Best Time to Visit</a>
     <a href="/saona-island-bayahibe/">Saona Island</a>
     <a href="/dominican-republic-entry-requirements/">Entry Requirements</a>
     <a href="#advertise">Advertise</a>
-    <a href="https://dominicanrealestatetour.com/" target="_blank" rel="noopener nofollow">DR Real Estate Tour</a>
-    <a href="https://agingsafelybaths.com" target="_blank" rel="noopener nofollow">AgingSafelyBaths.com</a>
-    <a href="https://showers4less.com" target="_blank" rel="noopener nofollow">Showers4Less.com</a>
   </div>
   <p style="font-size:12px; color:rgba(255,255,255,0.35); margin-top:20px;">© 2026 DominicanRepublicVacationSpots.com · All Rights Reserved · <a href="https://www.godominicanrepublic.com" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.35);">Official DR Tourism</a></p>
 <p style="text-align:center;font-size:.85rem;margin:14px 0"><a href="/about/" style="color:inherit">About</a> &middot; <a href="/contact/" style="color:inherit">Contact</a> &middot; <a href="/privacy/" style="color:inherit">Privacy &amp; affiliate disclosure</a></p>
@@ -1904,35 +1846,28 @@ function setLang(lang) {
   }
 }
 
-// ===== FAQ TOGGLE =====
-function toggleFaq(el) {
-  const item = el.parentElement;
-  const wasOpen = item.classList.contains('open');
-  document.querySelectorAll('.faq-item.open').forEach(i => i.classList.remove('open'));
-  if (!wasOpen) item.classList.add('open');
-}
 
 // ===== TRIP PLANNER =====
 const plans = {
   beach: {
-    en: "<h4>🏖️ Your Perfect Beach & Relax Itinerary</h4><p><strong>Base: Punta Cana (5–7 nights)</strong><br>Stay at an all-inclusive on Bávaro Beach — Punta Cana has over 50 of the Caribbean's best. Days: sunrise beach walk, late breakfast, watersports midday, pool bar, sunset cocktails. <strong>Day trip:</strong> Isla Saona — a full-day catamaran to a protected island with natural starfish pools. <strong>Evening pick:</strong> La Yola restaurant at Punta Cana marina. Side trip option: Las Terrenas for a more tranquil beach town feel with European café culture.</p>",
+    en: "<h4>🏖️ Your Perfect Beach & Relax Itinerary</h4><p><strong>Base: Punta Cana (5–7 nights)</strong><br>Stay at an all-inclusive on Bávaro Beach — there are dozens to choose from. Days: sunrise beach walk, late breakfast, watersports midday, pool bar, sunset cocktails. <strong>Day trip:</strong> Isla Saona — a full-day catamaran to a protected island with natural starfish pools. <strong>Evening pick:</strong> La Yola restaurant at Punta Cana marina. Side trip option: Las Terrenas for a more tranquil beach town feel with European café culture.</p>",
     es: "<h4>🏖️ Tu Itinerario Perfecto de Playa y Relax</h4><p><strong>Base: Punta Cana (5–7 noches)</strong><br>Hospédate en un todo incluido en Playa Bávaro. Días: caminata al amanecer, deportes acuáticos, bar de la piscina, cócteles al atardecer. <strong>Excursión:</strong> Isla Saona — un catamarán de día completo a una isla protegida con piscinas naturales de estrellas de mar. <strong>Alternativa:</strong> Las Terrenas para un ambiente de pueblo costero más tranquilo con cultura de café europeo.</p>"
   },
   adventure: {
-    en: "<h4>🧗 Your Adventure Itinerary</h4><p><strong>Day 1–2: Cabarete</strong> — Kite or windsurf lessons, Encuentro Beach surf. <strong>Day 3: Puerto Plata</strong> — 27 Charcos waterfalls, Fort San Felipe, the Malecón. <strong>Day 4–5: Jarabacoa</strong> — white-water rafting on the Yaque del Norte, hike to Salto de Jimaní waterfall, canyon rappelling. <strong>Day 6: Samaná</strong> — horseback ride to Cascada El Limón, then kayak the mangroves of Los Haitises. This is the DR most people never see — and the one they never forget.</p>",
-    es: "<h4>🧗 Tu Itinerario de Aventura</h4><p><strong>Días 1–2: Cabarete</strong> — Clases de kitesurf o windsurf, surf en Playa Encuentro. <strong>Día 3: Puerto Plata</strong> — Teleférico a Isabel de Torres, tirolesa, Fortaleza San Felipe. <strong>Días 4–5: Jarabacoa</strong> — rafting en el Yaque del Norte, senderismo a cascadas, rapel en cañones. <strong>Día 6: Samaná</strong> — a caballo hasta la Cascada El Limón, luego kayak por los manglares de Los Haitises.</p>"
+    en: "<h4>🧗 Your Adventure Itinerary</h4><p><strong>Day 1–2: Cabarete</strong> — Kite or windsurf lessons, Encuentro Beach surf. <strong>Day 3: Puerto Plata</strong> — 27 Charcos waterfalls, Fort San Felipe, the Malecón. <strong>Day 4–5: Jarabacoa</strong> — white-water rafting on the Yaque del Norte, hike to Salto de Jimenoa waterfall, canyon rappelling. <strong>Day 6: Samaná</strong> — horseback ride to Cascada El Limón, then kayak the mangroves of Los Haitises. This is the DR most people never see — and the one they never forget.</p>",
+    es: "<h4>🧗 Tu Itinerario de Aventura</h4><p><strong>Días 1–2: Cabarete</strong> — Clases de kitesurf o windsurf, surf en Playa Encuentro. <strong>Día 3: Puerto Plata</strong> — 27 Charcos de Damajagua, Fortaleza San Felipe y el Malecón. <strong>Días 4–5: Jarabacoa</strong> — rafting en el Yaque del Norte, senderismo a cascadas, rapel en cañones. <strong>Día 6: Samaná</strong> — a caballo hasta la Cascada El Limón, luego kayak por los manglares de Los Haitises.</p>"
   },
   culture: {
-    en: "<h4>🏛️ Your History & Culture Itinerary</h4><p><strong>Day 1–3: Santo Domingo</strong> — Zona Colonial UNESCO walking tour, Alcázar de Colón, Catedral Primada de América (oldest in the New World, 1512), Museo del Hombre Dominicano. Evening: dinner in an ancient Taíno cave at El Mesón de la Cava, then merengue at a local bachata bar. <strong>Day 4–5: Santiago</strong> — Monument to the Heroes of the Restoration, Cigar factory tours (the DR produces some of the world's finest), Mercado Modelo. <strong>Day 6: La Romana</strong> — Altos de Chavón, the extraordinary replica Mediterranean village with a 5,000-seat amphitheater.</p>",
-    es: "<h4>🏛️ Tu Itinerario de Historia y Cultura</h4><p><strong>Días 1–3: Santo Domingo</strong> — Tour a pie por la Zona Colonial UNESCO, Alcázar de Colón, Catedral Primada de América (la más antigua del Nuevo Mundo, 1512), Museo del Hombre Dominicano. Noche: cena en la cueva taína El Mesón de la Cava, luego merengue. <strong>Días 4–5: Santiago</strong> — Monumento a los Héroes, tours de fábricas de cigarros, Mercado Modelo. <strong>Día 6: La Romana</strong> — Altos de Chavón con su anfiteatro de 5,000 asientos.</p>"
+    en: "<h4>🏛️ Your History & Culture Itinerary</h4><p><strong>Day 1–3: Santo Domingo</strong> — Zona Colonial UNESCO walking tour, Alcázar de Colón, Catedral Primada de América (oldest in the New World, 1512), Museo del Hombre Dominicano. Evening: dinner in a cave restaurant such as El Mesón de la Cava, then merengue at a local bachata bar. <strong>Day 4–5: Santiago</strong> — Monument to the Heroes of the Restoration, Cigar factory tours (the DR produces some of the world's finest), Mercado Modelo. <strong>Day 6: La Romana</strong> — Altos de Chavón, the extraordinary replica Mediterranean village with a 5,000-seat amphitheater.</p>",
+    es: "<h4>🏛️ Tu Itinerario de Historia y Cultura</h4><p><strong>Días 1–3: Santo Domingo</strong> — Tour a pie por la Zona Colonial UNESCO, Alcázar de Colón, Catedral Primada de América (la más antigua del Nuevo Mundo, 1512), Museo del Hombre Dominicano. Noche: cena en un restaurante dentro de una cueva, como El Mesón de la Cava, luego merengue. <strong>Días 4–5: Santiago</strong> — Monumento a los Héroes, tours de fábricas de cigarros, Mercado Modelo. <strong>Día 6: La Romana</strong> — Altos de Chavón con su anfiteatro de 5,000 asientos.</p>"
   },
   romantic: {
     en: "<h4>💑 Your Romantic Getaway Itinerary</h4><p><strong>Base: Samaná or Las Terrenas (5–7 nights)</strong> — quieter, more intimate, stunningly beautiful. Stay at a boutique hotel on Playa Bonita or a hillside villa overlooking the bay. Days: private beach mornings, afternoon hike to Cascada El Limón (magical waterfall for two), evening tapas in Las Terrenas' French Quarter. <strong>Must-do:</strong> a private sunset catamaran with a bottle of Moët — they do this better than anywhere else in the Caribbean. If your trip falls January–March, whale watching in Samaná Bay is the most romantic spectacle on Earth.</p>",
     es: "<h4>💑 Tu Itinerario de Escapada Romántica</h4><p><strong>Base: Samaná o Las Terrenas (5–7 noches)</strong> — más tranquilo, íntimo y bellísimo. Hospédate en un hotel boutique en Playa Bonita o una villa en la colina. Días: mañanas privadas en la playa, tarde de senderismo a la Cascada El Limón, tapas nocturnas en el Barrio Francés de Las Terrenas. <strong>Imperdible:</strong> un catamarán privado al atardecer con champán. Si tu viaje cae entre enero y marzo, el avistamiento de ballenas en la Bahía de Samaná es el espectáculo más romántico del planeta.</p>"
   },
   family: {
-    en: "<h4>👨‍👩‍👧‍👦 Your Family Vacation Itinerary</h4><p><strong>Base: Punta Cana all-inclusive (7 nights)</strong> — Kids' clubs, lazy rivers, water parks, and calm shallow water on Bávaro Beach keep everyone happy. <strong>Day trip 1: Isla Saona</strong> — shallow lagoons with starfish, perfect for kids of all ages. <strong>Day trip 2: Manati Park</strong> — dolphin encounters, tropical bird shows, and Taíno cultural demonstrations. <strong>Day trip 3: Hoyo Azul</strong> — a brilliant blue cenote inside Scape Park. For older kids (10+), beginner kite lessons in Cabarete or ATV tours are unforgettable. Pack reef-safe sunscreen in bulk.</p>",
-    es: "<h4>👨‍👩‍👧‍👦</h4><p><strong>Base: Todo Incluido en Punta Cana (7 noches)</strong> — Clubes infantiles, ríos perezosos, parques acuáticos y aguas tranquilas en Playa Bávaro. <strong>Excursión 1: Isla Saona</strong> — lagunas poco profundas con estrellas de mar, perfectas para niños de todas las edades. <strong>Excursión 2: Parque Manati</strong> — encuentros con delfines y espectáculos. <strong>Excursión 3: Hoyo Azul</strong> — un brillante cenote azul. Para niños mayores (10+), clases de kitesurf para principiantes en Cabarete o tours en ATV son inolvidables.</p>"
+    en: "<h4>👨‍👩‍👧‍👦 Your Family Vacation Itinerary</h4><p><strong>Base: Punta Cana all-inclusive (7 nights)</strong> — Kids' clubs, lazy rivers, water parks, and calm shallow water on Bávaro Beach keep everyone happy. <strong>Day trip 1: Isla Saona</strong> — shallow lagoons with starfish, perfect for kids of all ages. <strong>Day trip 2: Bayahibe</strong> — a small village with calm water for an easy beach day. <strong>Day trip 3: Hoyo Azul</strong> — a brilliant blue cenote inside Scape Park. For older kids (10+), beginner kite lessons in Cabarete or ATV tours are unforgettable. Pack reef-safe sunscreen in bulk.</p>",
+    es: "<h4>👨‍👩‍👧‍👦</h4><p><strong>Base: Todo Incluido en Punta Cana (7 noches)</strong> — Clubes infantiles, ríos perezosos, parques acuáticos y aguas tranquilas en Playa Bávaro. <strong>Excursión 1: Isla Saona</strong> — lagunas poco profundas con estrellas de mar, perfectas para niños de todas las edades. <strong>Excursión 2: Bayahibe</strong> — un pueblo pequeño con mar tranquilo para un día de playa. <strong>Excursión 3: Hoyo Azul</strong> — un brillante cenote azul. Para niños mayores (10+), clases de kitesurf para principiantes en Cabarete o tours en ATV son inolvidables.</p>"
   },
   luxury: {
     en: "<h4>💎 Your Luxury Itinerary</h4><p><strong>Night 1–3: Casa de Campo, La Romana</strong> — one of the hemisphere's great luxury resort complexes. Three Pete Dye golf courses, private beaches, polo, shooting sports, and the Teeth of the Dog course (ranked among the Caribbean's best). Private villa with a chef option available. <strong>Night 4–5: Samaná by private catamaran</strong> — transfer aboard a chartered yacht to a luxury boutique on the Peninsula. Private waterfall visit at El Limón. <strong>Night 6–7: Punta Cana</strong> — helicopter transfer, Puntacana Resort & Club exclusive beach club. Dinner at La Yola. Spa morning. Private island day.</p>",

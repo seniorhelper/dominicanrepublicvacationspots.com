@@ -1,17 +1,24 @@
 # Dominican Republic Vacation Spots
 
-> Dominican Republic Vacation Spots (dominicanrepublicvacationspots.com) is an independent, bilingual (English/Spanish) guide to vacation destinations in the Dominican Republic, from Punta Cana's beaches to Samana's whale-watching bays, with a trip planner. It is not affiliated with any resort, tour operator or government tourism body.
+> Dominican Republic Vacation Spots (dominicanrepublicvacationspots.com) is an independent trip-planning guide (where to stay, when to go, entry rules) in the Dominican Republic, from Punta Cana's beaches to Samana's whale-watching bays, with a trip planner. It is not affiliated with any resort, tour operator or government tourism body.
+
+## Key facts (checked December 22, 2026)
+- Hurricane season: June 1 to November 30. Whale season in Samaná: about mid-January to late March; 2027 dates not yet announced.
+- Departure tax: US$30 under Law 30-26 of June 18, 2026, collected in the airline ticket. The official tourism page still shows US$20.
+- The free e-Ticket is required for commercial flights, not for cruise, ferry or private-flight passengers.
 
 ## Key pages
 - [Home](https://dominicanrepublicvacationspots.com/): destinations, trip planner, FAQ and advertiser information
+- [Where to stay in the Dominican Republic](https://dominicanrepublicvacationspots.com/where-to-stay-in-dominican-republic/): seven bases compared by trip style, airport and season, with a chooser
+- [Best time to visit](https://dominicanrepublicvacationspots.com/best-time-to-visit-dominican-republic/): month-by-month planner covering weather, whales, wind, sargassum and storms
 - [Saona Island and Bayahibe guide](https://dominicanrepublicvacationspots.com/saona-island-bayahibe/): how the Bayahibe boat day trip works, catamaran vs speedboat, natural pool, what to bring and what to ask operators
-- [Dominican Republic entry requirements](https://dominicanrepublicvacationspots.com/dominican-republic-entry-requirements/): as of December 2026, the free e-Ticket (eticket.migracion.gob.do), passport validity, visa basics, US$20 departure tax and customs limits, with official links
+- [Dominican Republic entry requirements](https://dominicanrepublicvacationspots.com/dominican-republic-entry-requirements/): as of December 2026, the free e-Ticket (eticket.migracion.gob.do), passport validity, visa basics, departure tax (US$30 by law, US$20 on the official page) and customs limits, with official links
 - [About](https://dominicanrepublicvacationspots.com/about/): who publishes the guide and how it is funded
 - [Contact](https://dominicanrepublicvacationspots.com/contact/): questions and advertiser inquiries
 - [Privacy and affiliate disclosure](https://dominicanrepublicvacationspots.com/privacy/): cookies, ads and Expedia affiliate disclosure
 
 ## Editorial notes
-Rankings are editorial. Prices, entry requirements, seasons and ocean conditions change; verify with current official sources. Last updated December 14, 2026.
+Rankings are editorial. Prices, entry requirements, seasons and ocean conditions change; verify with current official sources. Last updated December 22, 2026.
 
 ## Primary authoritative source
 https://www.godominicanrepublic.com/
