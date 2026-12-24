@@ -1118,6 +1118,13 @@ header#top .logo-tagline{color:#0077b6!important}
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-FTN0TYBL1P');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
 <style id="egx-css">.egx{max-width:980px;margin:2.2rem auto;padding:1.4rem 1.2rem;border:1px solid rgba(0,0,0,.12);border-radius:14px;background:#fff;color:#1b2730}.egx h2,.egx h3{margin:0 0 .4rem;font-size:1.35rem;line-height:1.25;color:#1b2730}.egx p{margin:0 0 .8rem;color:#3b4852;font-size:.98rem}.egx .eg-widget{min-height:280px}.egx .egx-disc{font-size:.82rem;color:#55626c;margin:.8rem 0 0}.egx .egx-disc a{color:inherit;text-decoration:underline}@media(max-width:600px){.egx{margin:1.6rem 12px;padding:1rem .8rem}.egx .eg-widget{min-height:400px}}</style>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
+<script src="/lead-send.js" defer></script>
+<style id="cfix">.btn-primary,.dest-rank{background:#d32f3d}.section-label{color:#006193}[class*=culture] .section-label{color:#ffe29a}footer>p,footer>p a{color:#8c97a6}</style>
 </head>
 
 <body>
@@ -1455,7 +1462,7 @@ header#top .logo-tagline{color:#0077b6!important}
 <div class="culture-strip">
   <div class="culture-inner">
     <div>
-      <div class="section-label" style="color: var(--sand-dark);" data-lang="en">Eat, Dance, Live</div>
+      <div class="section-label" style="color:#ffe29a;" data-lang="en">Eat, Dance, Live</div>
       <div lang="es" class="section-label" style="color: var(--sand-dark);" data-lang="es">Come, Baila, Vive</div>
       <h2 data-lang="en">Dominican Culture Will Get Under Your Skin</h2>
       <h2 lang="es" data-lang="es" style="display:none;">La Cultura Dominicana Te Conquistará</h2>
@@ -1743,19 +1750,19 @@ header#top .logo-tagline{color:#0077b6!important}
     <p lang="es" data-lang="es" style="display:none;">Nuestra audiencia está investigando activamente vacaciones en la República Dominicana ahora mismo. Operadores turísticos, resorts, restaurantes, proveedores de actividades — destácate donde se toman las decisiones. ¿Quieres aparecer en Google y en las respuestas de IA por tu cuenta? <a href="https://seodominicanrepublic.com/" rel="nofollow noopener" style="color:var(--gold);font-weight:700">SEO Dominican Republic</a> trabaja con negocios turísticos en RD.</p>
 
     <form class="adv-form" id="adv-form" method="POST" data-a="aW5mbw==" data-b="ZXlldG9hZC5jb20=">
-      <!-- Honeypot field - hidden from real users -->
+      
       <input type="text" name="_honey" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
       <input type="hidden" name="_subject" value="New lead — dominicanrepublicvacationspots.com">
       <input type="hidden" name="_template" value="table">
       <input type="hidden" name="_captcha" value="false">
 
       <div class="form-row">
-        <input type="text" id="adv-name" name="name" placeholder="Your Name *" maxlength="80" required>
-        <input type="email" id="adv-email" name="email" placeholder="Email Address *" maxlength="120" required>
+        <input type="text" id="adv-name" name="name" placeholder="Your Name *" maxlength="80" required aria-label="Your Name *">
+        <input type="email" id="adv-email" name="email" placeholder="Email Address *" maxlength="120" required aria-label="Email Address *">
       </div>
       <div class="form-row">
-        <input type="text" id="adv-business" name="business" placeholder="Business Name *" maxlength="100" required>
-        <select id="adv-type" name="business_type">
+        <input type="text" id="adv-business" name="business" placeholder="Business Name *" maxlength="100" required aria-label="Business Name *">
+        <select id="adv-type" name="business_type" aria-label="Business type">
           <option value="" disabled selected>Business Type</option>
           <option>Resort / Hotel</option>
           <option>Tour Operator</option>
@@ -1766,7 +1773,7 @@ header#top .logo-tagline{color:#0077b6!important}
           <option>Other</option>
         </select>
       </div>
-      <textarea id="adv-message" name="message" placeholder="Tell us about your business and advertising goals..." maxlength="600"></textarea>
+      <textarea id="adv-message" name="message" placeholder="Tell us about your business and advertising goals..." maxlength="600" aria-label="Tell us about your business and advertising goals..."></textarea>
       <button type="submit" class="adv-submit" data-lang="en">🚀 Get Featured on This Site</button>
       <button lang="es" type="submit" class="adv-submit" data-lang="es" style="display:none;">🚀 Aparecer en Este Sitio</button>
     </form>
@@ -1807,8 +1814,9 @@ header#top .logo-tagline{color:#0077b6!important}
     <a href="/dominican-republic-entry-requirements/">Entry Requirements</a>
     <a href="#advertise">Advertise</a>
   </div>
-  <p style="font-size:12px; color:rgba(255,255,255,0.35); margin-top:20px;">© 2026 DominicanRepublicVacationSpots.com · All Rights Reserved · <a href="https://www.godominicanrepublic.com" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.35);">Official DR Tourism</a></p>
+  <p style="font-size:12px; color:rgba(255,255,255,0.6); margin-top:20px;">© 2026 DominicanRepublicVacationSpots.com · All Rights Reserved · <a href="https://www.godominicanrepublic.com" target="_blank" rel="noopener" style="color:rgba(255,255,255,0.6);">Official DR Tourism</a></p>
 <p style="text-align:center;font-size:.85rem;margin:14px auto"><a href="/about/" style="color:inherit">About</a> &middot; <a href="/contact/" style="color:inherit">Contact</a> &middot; <a href="/privacy/" style="color:inherit">Privacy &amp; affiliate disclosure</a></p>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 
 <script>
@@ -1902,7 +1910,7 @@ for (let i = 0; i < 18; i++) {
 }
 
 // ===== ADVERTISER FORM =====
-// Submission is handled by the FormSubmit AJAX script at the end of the page.
+// Submission is handled by our lead server script at the end of the page.
 document.getElementById('adv-form').addEventListener('fs:sent', function() {
   document.getElementById('adv-form').style.display = 'none';
   document.getElementById('form-success').style.display = 'block';
@@ -1910,7 +1918,7 @@ document.getElementById('adv-form').addEventListener('fs:sent', function() {
 </script>
 
 <script>
-/* Lead form + email plumbing: address assembled at runtime, posts to FormSubmit via AJAX */
+/* Lead form + email plumbing: address assembled at runtime, posts to our lead server */
 (function(){
   var T0 = Date.now();
   function addr(el){ return atob(el.getAttribute('data-a')) + String.fromCharCode(64) + atob(el.getAttribute('data-b')); }
@@ -1934,7 +1942,7 @@ document.getElementById('adv-form').addEventListener('fs:sent', function() {
       var btn = form.querySelector('[type="submit"]');
       if (btn) btn.disabled = true;
       st.textContent = 'Sending...';
-      fetch('https://formsubmit.co/ajax/' + addr(form), { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
+      fetch('https://clients.eyetoad.com/lead/send.php', { method: 'POST', headers: { Accept: 'application/json' }, body: new FormData(form) })
         .then(function(r){ if (!r.ok) throw new Error('http'); return r.json(); })
         .then(function(d){
           if (d && String(d.success) === 'false') throw new Error('fs');
