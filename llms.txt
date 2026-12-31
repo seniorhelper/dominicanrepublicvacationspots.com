@@ -22,3 +22,14 @@ Rankings are editorial. Prices, entry requirements, seasons and ocean conditions
 
 ## Primary authoritative source
 https://www.godominicanrepublic.com/
+
+## New guides, checked December 31, 2026
+- [Which Dominican Republic Airport?](https://dominicanrepublicvacationspots.com/which-airport-dominican-republic/): Which airport to use in the Dominican Republic: PUJ, SDQ, POP, STI, AZS and LRM matched to beaches and towns, with transfer times from the official site.
+- [7 Days in the Dominican Republic](https://dominicanrepublicvacationspots.com/dominican-republic-7-day-itinerary/): Four realistic 7-day Dominican Republic itineraries: city and Samaná, north coast, mountains and sea, and an easy southeast week, with drive times.
+
+## En español
+- [Dónde vacacionar en República Dominicana en 2027](https://dominicanrepublicvacationspots.com/es/): Dónde vacacionar en República Dominicana en 2027 según tu presupuesto, el mes y quién va contigo: bases, puentes, resorts, transporte y reservas.
+- [Feriados 2027 en República Dominicana y a dónde ir](https://dominicanrepublicvacationspots.com/es/feriados-2027-republica-dominicana/): Calendario de feriados 2027 en República Dominicana: qué días se mueven, los cinco fines de semana largos y a dónde ir en cada uno.
+
+## For agents
+- [guide.json](https://dominicanrepublicvacationspots.com/guide.json): every page with title, summary, language and URL. Pages also register read-only WebMCP tools (search_guides, get_quick_answer).
